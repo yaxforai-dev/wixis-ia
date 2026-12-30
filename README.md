@@ -1,2 +1,3 @@
-# wixis-ia
-WiXis IA - paginas publicas de la app
+# WiXis IA
+
+Paginas publicas de la app WiXis IA.
