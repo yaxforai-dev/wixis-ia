@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WiXis IA</title>
+<style>
+  :root{--bg:#0a0a0f;--fg:#f2f2f5;--dim:#9a9aa6;--line:#23232e}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:44rem;margin:0 auto;padding:9vh 24px 72px}
+  .eyes{margin-bottom:40px}
+  .eyes svg{width:260px;height:78px;display:block}
+  h1{font-size:2.5rem;line-height:1.1;margin:0 0 10px;letter-spacing:-.02em;font-weight:600}
+  .tag{color:var(--dim);margin:0 0 44px;font-size:1.05rem}
+  p{margin:0 0 18px;color:#d6d6de}
+  h2{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);font-weight:600;margin:44px 0 14px}
+  ul{margin:0 0 18px;padding-left:20px;color:#d6d6de}
+  li{margin-bottom:8px}
+  a{color:#8ab4ff;text-decoration:none;border-bottom:1px solid rgba(138,180,255,.35)}
+  a:hover{border-bottom-color:#8ab4ff}
+  footer{margin-top:56px;padding-top:22px;border-top:1px solid var(--line);color:var(--dim);font-size:.9rem;display:flex;gap:22px;flex-wrap:wrap}
+</style>
+<div class="wrap">
+  <div class="eyes">
+    <svg viewBox="24 94 392 112" aria-label="Ojos de WiXis">
+      <defs>
+        <filter id="lensGlow" x="-40%" y="-60%" width="180%" height="220%">
+          <feGaussianBlur stdDeviation="3.2" result="b"/>
+          <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+        </filter>
+        <linearGradient id="lensFill" x1="30%" y1="0%" x2="60%" y2="100%">
+          <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d9d9e4"/>
+        </linearGradient>
+      </defs>
+      <path filter="url(#lensGlow)" fill="url(#lensFill)" d="M42 106 L198 120 C 196 160 170 188 130 188 C 88 188 44 158 42 106 Z"/>
+      <path filter="url(#lensGlow)" fill="url(#lensFill)" d="M222 120 L378 106 C 376 158 332 188 290 188 C 250 188 224 160 222 120 Z"/>
+    </svg>
+  </div>
+
+  <h1>WiXis IA</h1>
+  <p class="tag">Un asistente con ojos que vive en tu ordenador.</p>
+
+  <p>WiXis IA es una app de escritorio para macOS. Le escribes o le hablas, te contesta con voz, y además hace cosas: busca en la web, abre páginas, ejecuta comandos y crea documentos. Antes de cada acción en tu ordenador te pide permiso y tú eliges si no, una vez o siempre.</p>
+  <p>No hay servidores nuestros ni cuentas nuestras. La app corre en tu Mac y todo lo que hablas, escribes y creas se queda ahí.</p>
+
+  <h2>Qué necesitas</h2>
+  <ul>
+    <li>Un Mac con macOS.</li>
+    <li>Una cuenta de Google, solo para entrar.</li>
+    <li>Una clave de un proveedor de IA (NVIDIA u otro compatible). La pones tú en los ajustes.</li>
+  </ul>
+
+  <h2>Entrar con Google</h2>
+  <p>Al entrar, WiXis pide a Google tu nombre, tu correo y tu foto de perfil. Con eso sabe quién eres. No pide acceso a Gmail, ni a Drive, ni a tu calendario.</p>
+
+  <footer>
+    <a href="privacidad.html">Política de privacidad</a>
+    <a href="mailto:yax.for.ai@gmail.com">yax.for.ai@gmail.com</a>
+    <span>© 2026 WiXis IA</span>
+  </footer>
+</div>
+</html>
