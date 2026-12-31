@@ -37,8 +37,8 @@ ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeD
 
 ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
 
-Build description signature: 25826cab4791dd4ca41fd5511229d1e5
-Build description path: /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/XCBuildData/25826cab4791dd4ca41fd5511229d1e5.xcbuilddata
+Build description signature: 88c6470a27327724986f8b5574828422
+Build description path: /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/XCBuildData/88c6470a27327724986f8b5574828422.xcbuilddata
 CreateBuildDirectory /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules
     cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/WiXis.xcodeproj
     builtin-create-build-directory /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules
@@ -46,14 +46,6 @@ CreateBuildDirectory /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
 CreateBuildDirectory /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/ModuleCache.noindex
     cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/WiXis.xcodeproj
     builtin-create-build-directory /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/ModuleCache.noindex
-
-CreateBuildDirectory /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/CompilationCache.noindex
-    cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/WiXis.xcodeproj
-    builtin-create-build-directory /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/CompilationCache.noindex
-
-ClangStatCache /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKStatCaches.noindex/macosx27.2-26B118-9aa026f88bf9ed31cff8761912ac5bd1a7ff82d74745d5ef33555b35c4238456.sdkstatcache
-    cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/WiXis.xcodeproj
-    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -o /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKStatCaches.noindex/macosx27.2-26B118-9aa026f88bf9ed31cff8761912ac5bd1a7ff82d74745d5ef33555b35c4238456.sdkstatcache
 
 CreateBuildDirectory /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Products
     cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/WiXis.xcodeproj
@@ -63,9 +55,25 @@ CreateBuildDirectory /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
     cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/WiXis.xcodeproj
     builtin-create-build-directory /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex
 
+CreateBuildDirectory /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/CompilationCache.noindex
+    cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/WiXis.xcodeproj
+    builtin-create-build-directory /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/CompilationCache.noindex
+
+ClangStatCache /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKStatCaches.noindex/macosx27.2-26B118-9aa026f88bf9ed31cff8761912ac5bd1a7ff82d74745d5ef33555b35c4238456.sdkstatcache
+    cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/WiXis.xcodeproj
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -o /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKStatCaches.noindex/macosx27.2-26B118-9aa026f88bf9ed31cff8761912ac5bd1a7ff82d74745d5ef33555b35c4238456.sdkstatcache
+
+CreateBuildDirectory /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Products/Debug
+    cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/WiXis.xcodeproj
+    builtin-create-build-directory /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Products/Debug
+
 CreateBuildDirectory /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
     cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/WiXis.xcodeproj
     builtin-create-build-directory /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+WriteAuxiliaryFile /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis-f2254de0ea7a6052b90cb288772ecd66-VFS/all-product-headers.yaml
+    cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/WiXis.xcodeproj
+    write-file /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis-f2254de0ea7a6052b90cb288772ecd66-VFS/all-product-headers.yaml
 
 CreateBuildDirectory /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/PrecompiledHeaders
     cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/WiXis.xcodeproj
@@ -75,17 +83,25 @@ CreateBuildDirectory /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
     cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/WiXis.xcodeproj
     builtin-create-build-directory /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/ExplicitPrecompiledModules
 
-CreateBuildDirectory /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Products/Debug
-    cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/WiXis.xcodeproj
-    builtin-create-build-directory /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Products/Debug
-
-WriteAuxiliaryFile /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis-f2254de0ea7a6052b90cb288772ecd66-VFS/all-product-headers.yaml
-    cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/WiXis.xcodeproj
-    write-file /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis-f2254de0ea7a6052b90cb288772ecd66-VFS/all-product-headers.yaml
-
 CreateBuildDirectory /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug
     cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/WiXis.xcodeproj
     builtin-create-build-directory /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug
+
+WriteAuxiliaryFile /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/WiXis-own-target-headers.hmap (in target 'WiXis' from project 'WiXis')
+    cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
+    write-file /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/WiXis-own-target-headers.hmap
+
+WriteAuxiliaryFile /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/WiXis-project-headers.hmap (in target 'WiXis' from project 'WiXis')
+    cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
+    write-file /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/WiXis-project-headers.hmap
+
+WriteAuxiliaryFile /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/WiXis.DependencyMetadataFileList (in target 'WiXis' from project 'WiXis')
+    cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
+    write-file /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/WiXis.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/WiXis.DependencyStaticMetadataFileList (in target 'WiXis' from project 'WiXis')
+    cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
+    write-file /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/WiXis.DependencyStaticMetadataFileList
 
 WriteAuxiliaryFile /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/WiXis.hmap (in target 'WiXis' from project 'WiXis')
     cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
@@ -98,22 +114,6 @@ WriteAuxiliaryFile /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/b
 WriteAuxiliaryFile /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/WiXis-all-target-headers.hmap (in target 'WiXis' from project 'WiXis')
     cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
     write-file /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/WiXis-all-target-headers.hmap
-
-WriteAuxiliaryFile /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/WiXis-project-headers.hmap (in target 'WiXis' from project 'WiXis')
-    cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
-    write-file /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/WiXis-project-headers.hmap
-
-WriteAuxiliaryFile /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/WiXis-own-target-headers.hmap (in target 'WiXis' from project 'WiXis')
-    cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
-    write-file /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/WiXis-own-target-headers.hmap
-
-WriteAuxiliaryFile /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/WiXis.DependencyStaticMetadataFileList (in target 'WiXis' from project 'WiXis')
-    cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
-    write-file /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/WiXis.DependencyStaticMetadataFileList
-
-WriteAuxiliaryFile /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/WiXis.DependencyMetadataFileList (in target 'WiXis' from project 'WiXis')
-    cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
-    write-file /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/WiXis.DependencyMetadataFileList
 
 WriteAuxiliaryFile /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/WiXis-all-non-framework-target-headers.hmap (in target 'WiXis' from project 'WiXis')
     cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
@@ -147,13 +147,13 @@ WriteAuxiliaryFile /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/b
     cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
     write-file /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/Objects-normal/arm64/WiXis-OutputFileMap.json
 
-MkDir /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Products/Debug/WiXis.app/Contents/Resources (in target 'WiXis' from project 'WiXis')
-    cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
-    /bin/mkdir -p /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Products/Debug/WiXis.app/Contents/Resources
-
 MkDir /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Products/Debug/WiXis.app/Contents/MacOS (in target 'WiXis' from project 'WiXis')
     cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
     /bin/mkdir -p /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Products/Debug/WiXis.app/Contents/MacOS
+
+MkDir /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Products/Debug/WiXis.app/Contents/Resources (in target 'WiXis' from project 'WiXis')
+    cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
+    /bin/mkdir -p /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Products/Debug/WiXis.app/Contents/Resources
 
 MkDir /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Products/Debug/WiXis.app/Contents (in target 'WiXis' from project 'WiXis')
     cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
@@ -167,13 +167,13 @@ Ld /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Produ
     cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
     /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-macos14.0 -dynamiclib -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -Os -Xlinker -no_warn_duplicate_libraries -L/Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Products/Debug -F/Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Products/Debug -install_name @rpath/WiXis.debug.dylib -Xlinker -dependency_info -Xlinker /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/Objects-normal/arm64/WiXis_dependency_info.dat -o /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Products/Debug/WiXis.app/Contents/MacOS/__preview.dylib
 
-MkDir /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/assetcatalog_output/unthinned (in target 'WiXis' from project 'WiXis')
-    cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
-    /bin/mkdir -p /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/assetcatalog_output/unthinned
-
 MkDir /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/assetcatalog_output/thinned (in target 'WiXis' from project 'WiXis')
     cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
     /bin/mkdir -p /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/assetcatalog_output/thinned
+
+MkDir /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/assetcatalog_output/unthinned (in target 'WiXis' from project 'WiXis')
+    cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
+    /bin/mkdir -p /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/assetcatalog_output/unthinned
 
 GenerateAssetSymbols /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/WiXis/Assets.xcassets (in target 'WiXis' from project 'WiXis')
     cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
@@ -184,13 +184,13 @@ GenerateAssetSymbols /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/DerivedSources/GeneratedAssetSymbols.swift
 
 
-CpResource /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Products/Debug/WiXis.app/Contents/Resources/mesh.js /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/Moodbots/mesh.js (in target 'WiXis' from project 'WiXis')
-    cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
-    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/Moodbots/mesh.js /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Products/Debug/WiXis.app/Contents/Resources
-
 CpResource /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Products/Debug/WiXis.app/Contents/Resources/server /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/server (in target 'WiXis' from project 'WiXis')
     cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
     builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/server /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Products/Debug/WiXis.app/Contents/Resources
+
+CpResource /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Products/Debug/WiXis.app/Contents/Resources/mesh.js /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/Moodbots/mesh.js (in target 'WiXis' from project 'WiXis')
+    cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/Moodbots/mesh.js /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Products/Debug/WiXis.app/Contents/Resources
 
 CpResource /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Products/Debug/WiXis.app/Contents/Resources/icons /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/icons (in target 'WiXis' from project 'WiXis')
     cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
@@ -243,43 +243,43 @@ SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_wo
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/ptrcheck-1OP0HK9O2KKZKACJIYTL5K34T.pcm
 
-SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/_Builtin_stddef-BS6LPF4OOPN4WEN9JTIOQX0EX.pcm
-
-SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/DeveloperToolsSupport-BXVN9PQ4VSYF2V3A77TIH3DZ2.pcm
+SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/_AvailabilityInternal-1V7P655NJJOECNZMH2G9EU367.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/_Builtin_stdbool-9BRKPRB9CCK0C75QK30ZX52PM.pcm
 
-SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/_AvailabilityInternal-1V7P655NJJOECNZMH2G9EU367.pcm
+SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/DeveloperToolsSupport-BXVN9PQ4VSYF2V3A77TIH3DZ2.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/ptrauth-9YHEPPA6L5RPU7NG9CXUW0XXB.pcm
 
+SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/_SwiftConcurrencyShims-DSGIFXJNG6QGUD2F8YFA7RT1O.pcm
+
 SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/SwiftShims-8AQ03GYPEN930099CGQFGBM.pcm
 
-SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/_SwiftConcurrencyShims-DSGIFXJNG6QGUD2F8YFA7RT1O.pcm
+SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/_Builtin_stddef-BS6LPF4OOPN4WEN9JTIOQX0EX.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/_Builtin_stdarg-3YUEX18ZUMVSSSA4TR7YWNT4C.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/_DarwinFoundation1-DG7UPYAAUG1TRILWTC6XUORU7.pcm
 
-SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/_DarwinFoundation2-B7J4MJQBLX67N1OEL1R39KN1M.pcm
-
 SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/_Builtin_limits-AIHJ4QV2CI95WZMXPIYFWSPKT.pcm
 
-SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/string_h-6BZF11RX2QH9A3UUJVT3PD7IV.pcm
-
-SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/_Builtin_stdint-5062W25E553BV9FBA3MQYJ1OB.pcm
-
-SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/sys_types-357GCEPLV1HB4MISXT0JCCA1P.pcm
+SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/_DarwinFoundation2-B7J4MJQBLX67N1OEL1R39KN1M.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/_Builtin_tgmath-3XVXQS9J0SOEJO11GY78EEE81.pcm
 
+SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/sys_types-357GCEPLV1HB4MISXT0JCCA1P.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/_Builtin_stdint-5062W25E553BV9FBA3MQYJ1OB.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/string_h-6BZF11RX2QH9A3UUJVT3PD7IV.pcm
+
 SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/_Builtin_stdatomic-QVAEG0FCYCU43ODPGFRAPAAQ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/_Builtin_intrinsics-4E9O2R6Q1I0EO2FNCQ2JNKUP0.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/libDER-731JFSUCKBDLYFPIMVZLWVN66.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/_DarwinFoundation3-A7LAJ4VZTIKDXHIGVZNAR6CT8.pcm
-
-SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/_Builtin_intrinsics-4E9O2R6Q1I0EO2FNCQ2JNKUP0.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/_Builtin_inttypes-8FP57HQMJRDWZWWR4DSRAN7OX.pcm
 
@@ -287,19 +287,19 @@ SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_wo
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/simd-5PA3WM70SZ7BEZW5KCWX1GYV8.pcm
 
-SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/Compression-17JWSOSVJAWHNTGZ8ZP3IKH0H.pcm
-
 SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/libkern-BSUQI1K7QIL2TOS64A1MWA4BY.pcm
-
-SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/MachO-831ECSF2CLQHEDNK02IEO6XJX.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/launch-5D51X9IX6O1CB9L9YQ9NS2VZ2.pcm
 
+SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/Compression-17JWSOSVJAWHNTGZ8ZP3IKH0H.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/MachO-831ECSF2CLQHEDNK02IEO6XJX.pcm
+
 SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/CUPS-294K1XK89JX4VC76RMX2APRSM.pcm
 
-SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/ObjectiveC-86EYDUO7G07ZD25W5HAF3Y5MP.pcm
-
 SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/Spatial-AQEJGSFZA0C85291L554LIWU3.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/ObjectiveC-86EYDUO7G07ZD25W5HAF3Y5MP.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/os_object-BZCHP7DYJOULB5ZCZ4QO3RGTK.pcm
 
@@ -309,21 +309,21 @@ SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_wo
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/XPC-1N1BNY48AY7AEIJSOBRAZ763.pcm
 
-SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/dnssd-3NVVGPMVSLRDIMVS9YV2ZAVXM.pcm
-
 SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/CoreFoundation-8Y90G3DNHKSFIU9WQVB273Q0R.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/dnssd-3NVVGPMVSLRDIMVS9YV2ZAVXM.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/os-50RCXGH9BC22BYJHF93CK3WFU.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/Security-9V33NIK9D5ULBCW8MJ1GZ9T3G.pcm
 
-SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/IOKit-CTVH9HIRVP4A8TZ53PCL4KIMM.pcm
+SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/ColorSync-OQ61F6EDN78F3OHZ4AROML75.pcm
 
-SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/CFNetwork-C93X6QGQAR7BCQWJCLD3ROQPW.pcm
+SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/IOKit-CTVH9HIRVP4A8TZ53PCL4KIMM.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/CoreAudioTypes-BQ1NQFQ2DQXHE3DGG66ZMWNJB.pcm
 
-SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/ColorSync-OQ61F6EDN78F3OHZ4AROML75.pcm
+SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/CFNetwork-C93X6QGQAR7BCQWJCLD3ROQPW.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/CoreGraphics-4OM47FT2TVT8JPA2XIFVLS076.pcm
 
@@ -331,67 +331,67 @@ SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_wo
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/CoreServices-4BTM1BGVC4ZH942XOT00AHK6H.pcm
 
-SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/CoreText-2AVG3OP0WAKONI1WQLMUXYS28.pcm
-
 SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/ImageIO-IFCFF6WB16RNVVJIAZUUSZEB.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/CoreText-2AVG3OP0WAKONI1WQLMUXYS28.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/Foundation-R0G62AXQRJZ8VWA5MMQEM19Z.pcm
 
-SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/Symbols-44Y3OUMQNY115796HB20FZ58T.pcm
-
-SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/CoreData-EIST8VBFW4PLIA2AA1ZF3XWFV.pcm
-
-SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/Accessibility-AUBZPFQSWWZU7SPZ59H4VC1JN.pcm
-
-SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/JavaScriptCore-BPS667BOXL2TTOSXOV0A5W11A.pcm
-
-SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/ApplicationServices-3RB1IK3EA2USULERKR5SW1LA8.pcm
-
-SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/UniformTypeIdentifiers-DRPK9IC9WNG8UYCHMIOC2RWIR.pcm
-
-SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/IOSurface-AN9NPH4RRJLQND9Z4K038S10O.pcm
-
-SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/Network-2UVYUBQ9CKHFSUQQI54F1I6JY.pcm
+SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/DataDetection-7UE1SRQF01ASP4T6JF8EMMQLV.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/CoreTransferable-8FYD5AGG9A63DOVFHFS7OISGA.pcm
 
-SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/CoreMIDI-5MA8E0JIFM3IY12RQ1TLDWAJP.pcm
+SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/Accessibility-AUBZPFQSWWZU7SPZ59H4VC1JN.pcm
 
-SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/CoreAudio-9M2FOWWZZ2F6UYDBGE5U1368C.pcm
+SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/IOSurface-AN9NPH4RRJLQND9Z4K038S10O.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/ApplicationServices-3RB1IK3EA2USULERKR5SW1LA8.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/OSLog-6SRVRZ49THVUSBDXZ762NJHBM.pcm
 
-SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/Carbon-1Z7FUZVCDZZ6XVK5WO96UV913.pcm
+SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/JavaScriptCore-BPS667BOXL2TTOSXOV0A5W11A.pcm
 
-SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/DataDetection-7UE1SRQF01ASP4T6JF8EMMQLV.pcm
-
-SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/OpenGL-NFTAHXC2UKIQA86LW0O665B8.pcm
+SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/CoreMIDI-5MA8E0JIFM3IY12RQ1TLDWAJP.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/Metal-1I4VTH8R1VBYTS81QU3RVZVQZ.pcm
 
-SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/AudioToolbox-7ZVHO6Y136OFNFP6BS1128ZCX.pcm
+SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/OpenGL-NFTAHXC2UKIQA86LW0O665B8.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/UniformTypeIdentifiers-DRPK9IC9WNG8UYCHMIOC2RWIR.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/Symbols-44Y3OUMQNY115796HB20FZ58T.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/Carbon-1Z7FUZVCDZZ6XVK5WO96UV913.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/Network-2UVYUBQ9CKHFSUQQI54F1I6JY.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/CoreAudio-9M2FOWWZZ2F6UYDBGE5U1368C.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/CoreData-EIST8VBFW4PLIA2AA1ZF3XWFV.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/CoreVideo-1R4K3KF7XPF75H6A7PWNOITED.pcm
 
-SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/CoreImage-5C18FLZ4HHD2LK39OS8DL3E5Z.pcm
-
-SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/QuartzCore-7AG6FL5YXXVJC2R8J6H44PXP4.pcm
-
-SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/CoreML-VDEAKTQBXXDOLY5P26A4AVQU.pcm
+SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/AudioToolbox-7ZVHO6Y136OFNFP6BS1128ZCX.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/CoreMedia-AGVLUPOQ1KUQCICVIJ9YTF4GM.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/Accelerate-8M9NXN3ZSSB7NSMZVSUK8WUF1.pcm
 
+SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/QuartzCore-7AG6FL5YXXVJC2R8J6H44PXP4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/CoreML-VDEAKTQBXXDOLY5P26A4AVQU.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/CoreImage-5C18FLZ4HHD2LK39OS8DL3E5Z.pcm
+
 SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/SwiftUICore-2D2VOTLWKSGWMRD1K79JG0Z55.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/Vision-B3NRVLGI092XR9UW1DA85LRSB.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/VideoToolbox-463BZN7RAP44CMVWIEZHF0BT5.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/MediaToolbox-ADI92CWJ8M9O9DTVZYP00MOE1.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/AVFAudio-79XB19MCJHY22YQ1O76IQ1OIT.pcm
-
-SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/VideoToolbox-463BZN7RAP44CMVWIEZHF0BT5.pcm
-
-SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/Vision-B3NRVLGI092XR9UW1DA85LRSB.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/AppKit-L6JA4EE1QMZ2K5EAAHKLVZ00.pcm
 
@@ -399,15 +399,9 @@ SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_wo
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/Speech-BMK36SPYFHUF0RYDCXFQFGFCE.pcm
 
-SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/SwiftUI-2VJF40H2QME4Q5BIISS10XIK0.pcm
-
 SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/WebKit-IKWAZSJ3HNLUILQMHK6QUB7O.pcm
 
-SwiftEmitModule normal arm64 Emitting\ module\ for\ WiXis (in target 'WiXis' from project 'WiXis')
-
-SwiftCompile normal arm64 (in target 'WiXis' from project 'WiXis')
-    cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
-    
+SwiftExplicitDependencyGeneratePcm arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules/SwiftUI-2VJF40H2QME4Q5BIISS10XIK0.pcm
 
 SwiftCompile normal arm64 Compiling\ Clock.swift,\ Engine.swift,\ Frame.swift,\ Generated.swift /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/Moodbots/Clock.swift /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/Moodbots/Engine.swift /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/Moodbots/Frame.swift /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/Moodbots/Generated.swift (in target 'WiXis' from project 'WiXis')
 
@@ -441,6 +435,79 @@ SwiftCompile normal arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wix
     cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
     builtin-SwiftPerFileCompile Options.swift
 
+SwiftCompile normal arm64 Compiling\ ScreenReader.swift,\ Server.swift,\ ShapeFace.swift,\ Speech.swift /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/ScreenReader.swift /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/Server.swift /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/ShapeFace.swift /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/Speech.swift (in target 'WiXis' from project 'WiXis')
+
+SwiftCompile normal arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/ScreenReader.swift (in target 'WiXis' from project 'WiXis')
+    cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
+    builtin-SwiftPerFileCompile ScreenReader.swift
+
+SwiftCompile normal arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/Server.swift (in target 'WiXis' from project 'WiXis')
+    cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
+    builtin-SwiftPerFileCompile Server.swift
+
+SwiftCompile normal arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/ShapeFace.swift (in target 'WiXis' from project 'WiXis')
+    cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
+    builtin-SwiftPerFileCompile ShapeFace.swift
+
+SwiftCompile normal arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/Speech.swift (in target 'WiXis' from project 'WiXis')
+    cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
+    builtin-SwiftPerFileCompile Speech.swift
+
+SwiftCompile normal arm64 Compiling\ Model.swift,\ Motion.swift,\ Onboarding.swift,\ Panels.swift /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/Model.swift /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/Motion.swift /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/Onboarding.swift /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/Panels.swift (in target 'WiXis' from project 'WiXis')
+/Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/Model.swift:431:37: warning: result of call to 'run(resultType:body:)' is unused [#NoUsage]
+429 |                 if let link = obj["url"] as? String, let u = URL(string: link) {
+430 |                     #if os(macOS)
+431 |                     await MainActor.run { NSWorkspace.shared.open(u) }
+    |                                     `- warning: result of call to 'run(resultType:body:)' is unused [#NoUsage]
+432 |                     #endif
+433 |                 } else if let err = obj["error"] as? String {
+
+
+SwiftCompile normal arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/Model.swift (in target 'WiXis' from project 'WiXis')
+    cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
+    builtin-SwiftPerFileCompile Model.swift
+
+SwiftCompile normal arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/Motion.swift (in target 'WiXis' from project 'WiXis')
+    cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
+    builtin-SwiftPerFileCompile Motion.swift
+
+SwiftCompile normal arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/Onboarding.swift (in target 'WiXis' from project 'WiXis')
+    cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
+    builtin-SwiftPerFileCompile Onboarding.swift
+
+SwiftCompile normal arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/Panels.swift (in target 'WiXis' from project 'WiXis')
+    cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
+    builtin-SwiftPerFileCompile Panels.swift
+
+SwiftCompile normal arm64 Compiling\ Outline.swift,\ WebFace.swift,\ GeneratedAssetSymbols.swift /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/Moodbots/Outline.swift /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/Web/WebFace.swift /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'WiXis' from project 'WiXis')
+
+SwiftCompile normal arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/Moodbots/Outline.swift (in target 'WiXis' from project 'WiXis')
+    cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
+    builtin-SwiftPerFileCompile Outline.swift
+
+SwiftCompile normal arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/Web/WebFace.swift (in target 'WiXis' from project 'WiXis')
+    cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
+    builtin-SwiftPerFileCompile WebFace.swift
+
+SwiftCompile normal arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'WiXis' from project 'WiXis')
+    cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
+    builtin-SwiftPerFileCompile GeneratedAssetSymbols.swift
+
+SwiftEmitModule normal arm64 Emitting\ module\ for\ WiXis (in target 'WiXis' from project 'WiXis')
+/Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/Motion.swift:18:23: error: cannot find 'AnimationAnim' in scope
+ 16 |     static let pop = Animation.spring(response: 0.34, dampingFraction: 0.66)
+ 17 |     /// Desvanecidos y cruces cortos.
+ 18 |     static let fade = AnimationAnim.fade
+    |                       `- error: cannot find 'AnimationAnim' in scope
+ 19 |     /// Escalonado de listas: 28 ms entre elementos, con tope de 300 ms.
+ 20 |     static func stagger(_ index: Int, step: Double = 0.028, tope: Double = 0.30) -> Animation {
+Failed frontend command:
+/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swift-frontend -frontend -emit-module -experimental-skip-non-inlinable-function-bodies-without-types /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/ChatScreen.swift /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/Design.swift /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/EyesView.swift /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/MacApp.swift /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/Model.swift /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/Motion.swift /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/Onboarding.swift /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/Panels.swift /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/ScreenReader.swift /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/Server.swift /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/ShapeFace.swift /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/Speech.swift /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/Moodbots/Clock.swift /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/Moodbots/Engine.swift /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/Moodbots/Frame.swift /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/Moodbots/Generated.swift /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/Moodbots/Moodbot.swift /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/Moodbots/MoodbotView.swift /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/Moodbots/Options.swift /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/Moodbots/Outline.swift /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/Web/WebFace.swift /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/DerivedSources/GeneratedAssetSymbols.swift -target arm64-apple-macos14.0 -module-can-import-version AVFoundation 2475.13.5.1 2.0.0 -module-can-import-version DeveloperToolsSupport 24.20.2 24.20.2 -module-can-import-version Speech 3605.24.1.14 1.0.0 -module-can-import-version WebKit 7625.2.8.11 625.2.8 -disable-cross-import-overlay-search -swift-module-cross-import Vision /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Vision.framework/Modules/Vision.swiftcrossimport/FoundationModels.swiftoverlay -swift-module-cross-import Vision /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk/System/Library/Frameworks/Vision.framework/Modules/Vision.swiftcrossimport/FoundationModels.swiftoverlay -swift-module-cross-import WebKit /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Cryptexes/OS/System/Library/Frameworks/WebKit.framework/Modules/WebKit.swiftcrossimport/SwiftUI.swiftoverlay -swift-module-cross-import WebKit /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk/System/Library/Frameworks/WebKit.framework/Modules/WebKit.swiftcrossimport/SwiftUI.swiftoverlay -load-resolved-plugin /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins/libFoundationMacros.dylib\#/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server\#FoundationMacros -load-resolved-plugin /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins/libObservationMacros.dylib\#/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server\#ObservationMacros -load-resolved-plugin /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins/libPreviewsMacros.dylib\#/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server\#PreviewsMacros -load-resolved-plugin /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins/libSwiftMacros.dylib\#/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server\#SwiftMacros -load-resolved-plugin /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins/libSwiftUIMacros.dylib\#/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server\#SwiftUIMacros -disable-implicit-swift-modules -Xcc -fno-implicit-modules -Xcc -fno-implicit-module-maps -explicit-swift-module-map-file /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/Objects-normal/arm64/WiXis-dependencies-1.json -Xllvm -aarch64-use-tbi -enable-objc-interop -stack-check -sdk /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -I /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Products/Debug -F /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Products/Debug -module-cache-path /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -no-color-diagnostics -Xcc -fno-color-diagnostics -g -debug-info-format\=dwarf -dwarf-version\=4 -swift-version 5 -Onone -serialize-debugging-options -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -empty-abi-descriptor -validate-clang-modules-once -clang-build-session-file /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/ModuleCache.noindex/Session.modulevalidation -Xcc -working-directory -Xcc /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia -enable-anonymous-context-mangled-names -file-compilation-dir /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia -Xcc -ivfsstatcache -Xcc /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKStatCaches.noindex/macosx27.2-26B118-9aa026f88bf9ed31cff8761912ac5bd1a7ff82d74745d5ef33555b35c4238456.sdkstatcache -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -Xcc -iquote -Xcc /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/WiXis-generated-files.hmap -Xcc -I/Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/WiXis-own-target-headers.hmap -Xcc -I/Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/WiXis-all-target-headers.hmap -Xcc -iquote -Xcc /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/WiXis-project-headers.hmap -Xcc -I/Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Products/Debug/include -Xcc -I/Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/DerivedSources-normal/arm64 -Xcc -I/Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/DerivedSources/arm64 -Xcc -I/Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/DerivedSources -no-auto-bridging-header-chaining -module-name WiXis -const-gather-protocols-file /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/Objects-normal/arm64/WiXis_const_extract_protocols.json -disable-clang-spi -clang-target arm64-apple-macos27.2 -target-sdk-version 27.2 -target-sdk-name macosx27.2 -in-process-plugin-server-path /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/libSwiftInProcPluginServer.dylib -emit-module-doc-path /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/Objects-normal/arm64/WiXis.swiftdoc -emit-module-source-info-path /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/Objects-normal/arm64/WiXis.swiftsourceinfo -emit-objc-header-path /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/Objects-normal/arm64/WiXis-Swift.h -serialize-diagnostics-path /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/Objects-normal/arm64/WiXis-primary-emit-module.dia -emit-dependencies-path /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/Objects-normal/arm64/WiXis-primary-emit-module.d -o /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/Objects-normal/arm64/WiXis.swiftmodule -emit-abi-descriptor-path /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/Objects-normal/arm64/WiXis.abi.json
+
+SwiftCompile normal arm64 (in target 'WiXis' from project 'WiXis')
+    cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
+    
+
 SwiftCompile normal arm64 Compiling\ ChatScreen.swift,\ Design.swift,\ EyesView.swift,\ MacApp.swift /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/ChatScreen.swift /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/Design.swift /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/EyesView.swift /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/MacApp.swift (in target 'WiXis' from project 'WiXis')
 
 SwiftCompile normal arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/ChatScreen.swift (in target 'WiXis' from project 'WiXis')
@@ -459,161 +526,17 @@ SwiftCompile normal arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wix
     cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
     builtin-SwiftPerFileCompile MacApp.swift
 
-SwiftCompile normal arm64 Compiling\ Outline.swift,\ WebFace.swift,\ GeneratedAssetSymbols.swift /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/Moodbots/Outline.swift /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/Web/WebFace.swift /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'WiXis' from project 'WiXis')
-
-SwiftCompile normal arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/Moodbots/Outline.swift (in target 'WiXis' from project 'WiXis')
-    cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
-    builtin-SwiftPerFileCompile Outline.swift
-
-SwiftCompile normal arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/Web/WebFace.swift (in target 'WiXis' from project 'WiXis')
-    cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
-    builtin-SwiftPerFileCompile WebFace.swift
-
-SwiftCompile normal arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'WiXis' from project 'WiXis')
-    cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
-    builtin-SwiftPerFileCompile GeneratedAssetSymbols.swift
-
-SwiftCompile normal arm64 Compiling\ Model.swift,\ Motion.swift,\ Onboarding.swift,\ Panels.swift /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/Model.swift /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/Motion.swift /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/Onboarding.swift /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/Panels.swift (in target 'WiXis' from project 'WiXis')
-
-SwiftCompile normal arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/Model.swift (in target 'WiXis' from project 'WiXis')
-    cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
-    builtin-SwiftPerFileCompile Model.swift
-
-SwiftCompile normal arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/Motion.swift (in target 'WiXis' from project 'WiXis')
-    cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
-    builtin-SwiftPerFileCompile Motion.swift
-
-SwiftCompile normal arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/Onboarding.swift (in target 'WiXis' from project 'WiXis')
-    cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
-    builtin-SwiftPerFileCompile Onboarding.swift
-
-SwiftCompile normal arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/Panels.swift (in target 'WiXis' from project 'WiXis')
-    cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
-    builtin-SwiftPerFileCompile Panels.swift
-
-/Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/Model.swift:431:37: warning: result of call to 'run(resultType:body:)' is unused [#NoUsage]
-429 |                 if let link = obj["url"] as? String, let u = URL(string: link) {
-430 |                     #if os(macOS)
-431 |                     await MainActor.run { NSWorkspace.shared.open(u) }
-    |                                     `- warning: result of call to 'run(resultType:body:)' is unused [#NoUsage]
-432 |                     #endif
-433 |                 } else if let err = obj["error"] as? String {
-
-[#NoUsage]: <https://docs.swift.org/compiler/documentation/diagnostics/no-usage>
-SwiftCompile normal arm64 Compiling\ ScreenReader.swift,\ Server.swift,\ ShapeFace.swift,\ Speech.swift /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/ScreenReader.swift /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/Server.swift /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/ShapeFace.swift /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/Speech.swift (in target 'WiXis' from project 'WiXis')
-/Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/ScreenReader.swift:12:16: warning: 'CGWindowListCreateImage' was deprecated in macOS 14.0: Please use ScreenCaptureKit instead. [#DeprecatedDeclaration]
-10 |         guard let screen = NSScreen.main else { return nil }
-11 |         let rect = screen.frame
-12 |         return CGWindowListCreateImage(rect, .optionOnScreenOnly, kCGNullWindowID, [.bestResolution])
-   |                `- warning: 'CGWindowListCreateImage' was deprecated in macOS 14.0: Please use ScreenCaptureKit instead. [#DeprecatedDeclaration]
-13 |     }
-14 | 
-
-[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
-
-SwiftCompile normal arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/ScreenReader.swift (in target 'WiXis' from project 'WiXis')
-    cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
-    builtin-SwiftPerFileCompile ScreenReader.swift
-
-SwiftCompile normal arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/Server.swift (in target 'WiXis' from project 'WiXis')
-    cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
-    builtin-SwiftPerFileCompile Server.swift
-
-SwiftCompile normal arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/ShapeFace.swift (in target 'WiXis' from project 'WiXis')
-    cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
-    builtin-SwiftPerFileCompile ShapeFace.swift
-
-SwiftCompile normal arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/Speech.swift (in target 'WiXis' from project 'WiXis')
-    cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
-    builtin-SwiftPerFileCompile Speech.swift
-
-SwiftDriverJobDiscovery normal arm64 Emitting module for WiXis (in target 'WiXis' from project 'WiXis')
-
-SwiftDriver\ Compilation\ Requirements WiXis normal arm64 com.apple.xcode.tools.swift.compiler (in target 'WiXis' from project 'WiXis')
-    cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
-    builtin-Swift-Compilation-Requirements -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name WiXis -Onone @/Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/Objects-normal/arm64/WiXis.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -target arm64-apple-macos14.0 -g -module-cache-path /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -index-store-path /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Index.noindex/DataStore -swift-version 5 -I /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Products/Debug -F /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Products/Debug -emit-localized-strings -emit-localized-strings-path /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/Objects-normal/arm64 -c -j6 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKStatCaches.noindex/macosx27.2-26B118-9aa026f88bf9ed31cff8761912ac5bd1a7ff82d74745d5ef33555b35c4238456.sdkstatcache -output-file-map /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/Objects-normal/arm64/WiXis-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/ModuleCache.noindex -sdk-module-cache-path /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/Objects-normal/arm64/WiXis.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/Objects-normal/arm64/WiXis-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/Objects-normal/arm64/WiXis_const_extract_protocols.json -Xcc -iquote -Xcc /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/WiXis-generated-files.hmap -Xcc -I/Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/WiXis-own-target-headers.hmap -Xcc -I/Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/WiXis-all-target-headers.hmap -Xcc -iquote -Xcc /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/WiXis-project-headers.hmap -Xcc -I/Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Products/Debug/include -Xcc -I/Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/DerivedSources-normal/arm64 -Xcc -I/Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/DerivedSources/arm64 -Xcc -I/Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/Objects-normal/arm64/WiXis-Swift.h -working-directory /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia -experimental-emit-module-separately -disable-cmo
-
-SwiftDriverJobDiscovery normal arm64 Compiling Clock.swift, Engine.swift, Frame.swift, Generated.swift (in target 'WiXis' from project 'WiXis')
-
-SwiftDriverJobDiscovery normal arm64 Compiling Moodbot.swift, MoodbotView.swift, Options.swift (in target 'WiXis' from project 'WiXis')
-
-SwiftMergeGeneratedHeaders /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/DerivedSources/WiXis-Swift.h /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/Objects-normal/arm64/WiXis-Swift.h (in target 'WiXis' from project 'WiXis')
-    cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
-    builtin-swiftHeaderTool -arch arm64 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/Objects-normal/arm64/WiXis-Swift.h -o /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/DerivedSources/WiXis-Swift.h
-
-Copy /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Products/Debug/WiXis.swiftmodule/arm64-apple-macos.swiftmodule /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/Objects-normal/arm64/WiXis.swiftmodule (in target 'WiXis' from project 'WiXis')
-    cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
-    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks -rename /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/Objects-normal/arm64/WiXis.swiftmodule /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Products/Debug/WiXis.swiftmodule/arm64-apple-macos.swiftmodule
-
-Copy /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Products/Debug/WiXis.swiftmodule/arm64-apple-macos.swiftdoc /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/Objects-normal/arm64/WiXis.swiftdoc (in target 'WiXis' from project 'WiXis')
-    cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
-    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks -rename /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/Objects-normal/arm64/WiXis.swiftdoc /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Products/Debug/WiXis.swiftmodule/arm64-apple-macos.swiftdoc
-
-Copy /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Products/Debug/WiXis.swiftmodule/arm64-apple-macos.abi.json /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/Objects-normal/arm64/WiXis.abi.json (in target 'WiXis' from project 'WiXis')
-    cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
-    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks -rename /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/Objects-normal/arm64/WiXis.abi.json /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Products/Debug/WiXis.swiftmodule/arm64-apple-macos.abi.json
-
-Copy /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Products/Debug/WiXis.swiftmodule/Project/arm64-apple-macos.swiftsourceinfo /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/Objects-normal/arm64/WiXis.swiftsourceinfo (in target 'WiXis' from project 'WiXis')
-    cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
-    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks -rename /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/Objects-normal/arm64/WiXis.swiftsourceinfo /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Products/Debug/WiXis.swiftmodule/Project/arm64-apple-macos.swiftsourceinfo
-
-SwiftDriverJobDiscovery normal arm64 Compiling Outline.swift, WebFace.swift, GeneratedAssetSymbols.swift (in target 'WiXis' from project 'WiXis')
-
-SwiftDriverJobDiscovery normal arm64 Compiling ScreenReader.swift, Server.swift, ShapeFace.swift, Speech.swift (in target 'WiXis' from project 'WiXis')
-
-SwiftDriverJobDiscovery normal arm64 Compiling ChatScreen.swift, Design.swift, EyesView.swift, MacApp.swift (in target 'WiXis' from project 'WiXis')
-
-SwiftDriverJobDiscovery normal arm64 Compiling Model.swift, Motion.swift, Onboarding.swift, Panels.swift (in target 'WiXis' from project 'WiXis')
-
-SwiftDriver\ Compilation WiXis normal arm64 com.apple.xcode.tools.swift.compiler (in target 'WiXis' from project 'WiXis')
-    cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
-    builtin-Swift-Compilation -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name WiXis -Onone @/Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/Objects-normal/arm64/WiXis.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -target arm64-apple-macos14.0 -g -module-cache-path /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -index-store-path /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Index.noindex/DataStore -swift-version 5 -I /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Products/Debug -F /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Products/Debug -emit-localized-strings -emit-localized-strings-path /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/Objects-normal/arm64 -c -j6 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKStatCaches.noindex/macosx27.2-26B118-9aa026f88bf9ed31cff8761912ac5bd1a7ff82d74745d5ef33555b35c4238456.sdkstatcache -output-file-map /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/Objects-normal/arm64/WiXis-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/ModuleCache.noindex -sdk-module-cache-path /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/Objects-normal/arm64/WiXis.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/Objects-normal/arm64/WiXis-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/Objects-normal/arm64/WiXis_const_extract_protocols.json -Xcc -iquote -Xcc /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/WiXis-generated-files.hmap -Xcc -I/Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/WiXis-own-target-headers.hmap -Xcc -I/Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/WiXis-all-target-headers.hmap -Xcc -iquote -Xcc /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/WiXis-project-headers.hmap -Xcc -I/Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Products/Debug/include -Xcc -I/Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/DerivedSources-normal/arm64 -Xcc -I/Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/DerivedSources/arm64 -Xcc -I/Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/Objects-normal/arm64/WiXis-Swift.h -working-directory /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia -experimental-emit-module-separately -disable-cmo
-
-Ld /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Products/Debug/WiXis.app/Contents/MacOS/WiXis.debug.dylib normal (in target 'WiXis' from project 'WiXis')
-    cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
-    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-macos14.0 -dynamiclib -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -Os -Xlinker -no_warn_duplicate_libraries -L/Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug -L/Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Products/Debug -F/Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug -F/Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Products/Debug -filelist /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/Objects-normal/arm64/WiXis.LinkFileList -install_name @rpath/WiXis.debug.dylib -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @executable_path/../Frameworks -Xlinker -object_path_lto -Xlinker /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/Objects-normal/arm64/WiXis_lto.o -rdynamic -Xlinker -dependency_info -Xlinker /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/Objects-normal/arm64/WiXis_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/Objects-normal/arm64/WiXis.swiftmodule -Xlinker -alias -Xlinker _main -Xlinker ___debug_main_executable_dylib_entry_point -o /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Products/Debug/WiXis.app/Contents/MacOS/WiXis.debug.dylib
-
-ConstructStubExecutorLinkFileList /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/WiXis-ExecutorLinkFileList-normal-arm64.txt (in target 'WiXis' from project 'WiXis')
-    cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
-    construct-stub-executor-link-file-list /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Products/Debug/WiXis.app/Contents/MacOS/WiXis.debug.dylib /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/libPreviewsJITStubExecutor_no_swift_entry_point.a /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/libPreviewsJITStubExecutor.a --output /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/WiXis-ExecutorLinkFileList-normal-arm64.txt
-note: Using stub executor library with Swift entry point. (in target 'WiXis' from project 'WiXis')
-
-Ld /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Products/Debug/WiXis.app/Contents/MacOS/WiXis normal (in target 'WiXis' from project 'WiXis')
-    cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
-    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-macos14.0 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -Os -Xlinker -no_warn_duplicate_libraries -L/Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Products/Debug -F/Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Products/Debug -Xlinker -rpath -Xlinker @executable_path -Xlinker -rpath -Xlinker @executable_path/../Frameworks -rdynamic -e ___debug_blank_executor_main -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_dylib -Xlinker /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/WiXis-DebugDylibPath-normal-arm64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_instlnm -Xlinker /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/WiXis-DebugDylibInstallName-normal-arm64.txt -Xlinker -filelist -Xlinker /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/WiXis-ExecutorLinkFileList-normal-arm64.txt /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Products/Debug/WiXis.app/Contents/MacOS/WiXis.debug.dylib -o /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Products/Debug/WiXis.app/Contents/MacOS/WiXis
-
-CopySwiftLibs /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Products/Debug/WiXis.app (in target 'WiXis' from project 'WiXis')
-    cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
-    builtin-swiftStdLibTool --copy --verbose --scan-executable /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Products/Debug/WiXis.app/Contents/MacOS/WiXis.debug.dylib --scan-folder /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Products/Debug/WiXis.app/Contents/Frameworks --scan-folder /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Products/Debug/WiXis.app/Contents/PlugIns --scan-folder /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Products/Debug/WiXis.app/Contents/Library/SystemExtensions --scan-folder /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Products/Debug/WiXis.app/Contents/Extensions --platform macosx --toolchain /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v27.2.47.0.X7rf57/Metal.xctoolchain --toolchain /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Products/Debug/WiXis.app/Contents/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os --back-deploy-swift-span
-Ignoring --strip-bitcode because --sign was not passed
-
-ExtractAppIntentsMetadata (in target 'WiXis' from project 'WiXis')
-    cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
-    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v27.2.47.0.X7rf57/Metal.xctoolchain --module-name WiXis --sdk-root /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk --xcode-version 27B52 --platform-family macOS --deployment-target 14.0 --bundle-identifier com.yax.wixis --output /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Products/Debug/WiXis.app/Contents/Resources --target-triple arm64-apple-macos14.0 --binary-file /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Products/Debug/WiXis.app/Contents/MacOS/WiXis --dependency-file /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/Objects-normal/arm64/WiXis_dependency_info.dat --stringsdata-file /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/Objects-normal/arm64/WiXis.SwiftFileList --metadata-file-list /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/WiXis.DependencyMetadataFileList --static-metadata-file-list /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/WiXis.DependencyStaticMetadataFileList --swift-const-vals-list /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/WiXis.build/Debug/WiXis.build/Objects-normal/arm64/WiXis.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --no-app-shortcuts-localization
-2026-12-31 17:36:52.796 appintentsmetadataprocessor[70379:2055767] Starting App Intents metadata extraction
-2026-12-31 17:36:52.809 appintentsmetadataprocessor[70379:2055767] warning: Metadata extraction skipped, no AppIntents.framework dependency found
-
-RegisterExecutionPolicyException /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Products/Debug/WiXis.app (in target 'WiXis' from project 'WiXis')
-    cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
-    builtin-RegisterExecutionPolicyException /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Products/Debug/WiXis.app
-
-Validate /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Products/Debug/WiXis.app (in target 'WiXis' from project 'WiXis')
-    cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
-    builtin-validationUtility /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Products/Debug/WiXis.app -no-validate-extension -infoplist-subpath Contents/Info.plist
-
-Touch /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Products/Debug/WiXis.app (in target 'WiXis' from project 'WiXis')
-    cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
-    /usr/bin/touch -c /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Products/Debug/WiXis.app
-
-RegisterWithLaunchServices /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Products/Debug/WiXis.app (in target 'WiXis' from project 'WiXis')
-    cd /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia
-    builtin-lsregisterurl --record-path /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/XCBuildData/registered-launchservices.txt -- /System/Library/Frameworks/CoreServices.framework/Versions/Current/Frameworks/LaunchServices.framework/Versions/Current/Support/lsregister -f -R -trusted /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Products/Debug/WiXis.app
-
-PruneExplicitPrecompiledModules /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/ExplicitPrecompiledModules
-
 PruneExplicitPrecompiledModules /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
 
 PruneExplicitPrecompiledModules /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/SDKExplicitPrecompiledModules
 
-** BUILD SUCCEEDED **
+PruneExplicitPrecompiledModules /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build/Build/Intermediates.noindex/ExplicitPrecompiledModules
 
+** BUILD FAILED **
+
+
+The following build commands failed:
+	SwiftEmitModule normal arm64 Emitting\ module\ for\ WiXis (in target 'WiXis' from project 'WiXis')
+	SwiftCompile normal arm64 (in target 'WiXis' from project 'WiXis')
+	Building project WiXis with scheme WiXis and configuration Debug
+(3 failures)
