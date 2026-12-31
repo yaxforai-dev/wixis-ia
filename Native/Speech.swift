@@ -33,7 +33,7 @@ final class Dictation: ObservableObject {
         SFSpeechRecognizer.requestAuthorization { status in
             Task { @MainActor in
                 guard status == .authorized else { self.failed = true; return }
-                pedirMicrofono { ok in
+                self.pedirMicrofono { ok in
                     Task { @MainActor in
                         guard ok else { self.failed = true; return }
                         self.begin()

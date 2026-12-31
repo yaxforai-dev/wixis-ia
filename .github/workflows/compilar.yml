@@ -46,10 +46,10 @@ jobs:
             CODE_SIGNING_ALLOWED=NO CODE_SIGN_IDENTITY="" CODE_SIGNING_REQUIRED=NO \
             build 2>&1 | tee ios.log
 
-      # La captura se hace desde un estado LIMPIO: HOME temporal, sin historial,
-      # sin carpetas y sin cuentas. Solo se captura la ventana de WiXis, nunca el
-      # escritorio, y NO se sube al repo: va como artifact privado del run.
-      - name: Abrir la app limpia y capturar solo su ventana
+      # La captura se hace desde un estado LIMPIO (HOME temporal, sin historial,
+      # sin carpetas, sin cuentas) y la hace la propia app dibujandose a si misma:
+      # asi no hace falta permiso de Grabacion de pantalla. No se sube al repo.
+      - name: Abrir la app limpia y capturarla
         id: captura
         if: steps.mac.outcome == 'success'
         continue-on-error: true
@@ -58,17 +58,18 @@ jobs:
           APP="build/Build/Products/Debug/WiXis.app"
           if [ ! -d "$APP" ]; then echo "no hay app compilada"; exit 0; fi
           rm -rf /tmp/wixis-demo && mkdir -p /tmp/wixis-demo
-          HOME=/tmp/wixis-demo "$APP/Contents/MacOS/WiXis" >/tmp/wixis-demo/app.log 2>&1 &
-          sleep 10
-          ID=$(swift ci/ventana.swift 2>/dev/null | head -1)
-          echo "ventana: ${ID:-no encontrada}"
-          if [ -n "${ID:-}" ]; then
-            screencapture -x -o -l "$ID" ci/ultima-captura.png && echo "capturada la ventana $ID"
-            sips -g pixelWidth -g pixelHeight ci/ultima-captura.png 2>/dev/null | tail -2
+          rm -f ci/ultima-captura.png
+          HOME=/tmp/wixis-demo WIXIS_CAPTURA="$PWD/ci/ultima-captura.png" WIXIS_CAPTURA_ESPERA=9 \
+            "$APP/Contents/MacOS/WiXis" >/tmp/wixis-demo/app.log 2>&1 &
+          for i in $(seq 1 40); do
+            [ -s ci/ultima-captura.png ] && break
+            sleep 1
+          done
+          if [ -s ci/ultima-captura.png ]; then
+            echo "captura hecha:"; sips -g pixelWidth -g pixelHeight ci/ultima-captura.png | tail -2
           else
-            echo "sin ventana: no capturo nada"
+            echo "sin captura; log de la app:"; tail -20 /tmp/wixis-demo/app.log
           fi
-          osascript -e 'tell application "WiXis" to quit' >/dev/null 2>&1 || true
           pkill -f 'WiXis.app/Contents/MacOS/WiXis' >/dev/null 2>&1 || true
 
       - name: Guardar la captura como artifact (no va al repo)
@@ -116,14 +117,18 @@ jobs:
               git remote add origin "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
             }
           mkdir -p "$tmp/ci"
-          cp ci/ultimo-build.txt "$tmp/ci/" 2>/dev/null || true
-          cp ci/ultimo-build-mac.log "$tmp/ci/" 2>/dev/null || true
-          cp ci/ultimo-build-ios.log "$tmp/ci/" 2>/dev/null || true
+          cp "$GITHUB_WORKSPACE/ci/ultimo-build.txt" "$tmp/ci/" 2>/dev/null || true
+          cp "$GITHUB_WORKSPACE/ci/ultimo-build-mac.log" "$tmp/ci/" 2>/dev/null || true
+          cp "$GITHUB_WORKSPACE/ci/ultimo-build-ios.log" "$tmp/ci/" 2>/dev/null || true
           cd "$tmp"
           git add -A
           git -c user.name="WiXis CI" -c user.email="ci@wixis.local" \
             commit -m "resultado $GITHUB_SHA [skip ci]" || echo "sin cambios que guardar"
-          git push -f origin HEAD:resultados
+          if git rev-parse --verify HEAD >/dev/null 2>&1; then
+            git push -f origin HEAD:resultados
+          else
+            echo "no hay nada que guardar en la rama resultados"
+          fi
 
       - name: Fallar si algo no compilo
         if: steps.mac.outcome != 'success' || steps.ios.outcome != 'success'

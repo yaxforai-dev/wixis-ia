@@ -3,6 +3,27 @@ import SwiftUI
 import CoreGraphics
 import AppKit
 
+/// Solo para la compilacion automatica: si existe WIXIS_CAPTURA con una ruta,
+/// la app se dibuja a si misma en un PNG y se cierra. Sin esa variable no hace nada.
+enum Captura {
+    static func instalarSiSePide() {
+        guard let ruta = ProcessInfo.processInfo.environment["WIXIS_CAPTURA"], !ruta.isEmpty else { return }
+        let espera = Double(ProcessInfo.processInfo.environment["WIXIS_CAPTURA_ESPERA"] ?? "5") ?? 5
+        DispatchQueue.main.asyncAfter(deadline: .now() + espera) {
+            if let ventana = NSApp.windows.first(where: { $0.isVisible }), let vista = ventana.contentView {
+                let caja = vista.bounds
+                if caja.width > 1, caja.height > 1, let rep = vista.bitmapImageRepForCachingDisplay(in: caja) {
+                    vista.cacheDisplay(in: caja, to: rep)
+                    if let datos = rep.representation(using: .png, properties: [:]) {
+                        try? datos.write(to: URL(fileURLWithPath: ruta))
+                    }
+                }
+            }
+            NSApp.terminate(nil)
+        }
+    }
+}
+
 @main
 struct WiXisMacApp: App {
     @StateObject private var server = ServerController()
@@ -13,6 +34,7 @@ struct WiXisMacApp: App {
             ChatScreen(wixis: wixis)
                 .frame(minWidth: 480, minHeight: 380)
                 .onAppear {
+                    Captura.instalarSiSePide()
                     server.onPort = { newPort in
                         wixis.setBase(URL(string: "http://127.0.0.1:\(newPort)/")!)
                     }
