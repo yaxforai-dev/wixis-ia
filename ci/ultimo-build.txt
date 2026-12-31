@@ -1,5 +1,5 @@
-commit: f335c95f80f5ee8a2aea14eed2b9d29308d2d4e8
-fecha: 2026-12-31 17:47:53 CET
+commit: 880d4163751bdfb469e70f00d65e68f90b45b46a
+fecha: 2026-12-31 17:48:38 CET
 mac: failure
 ios: failure
 captura: skipped
