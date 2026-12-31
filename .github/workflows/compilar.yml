@@ -71,9 +71,12 @@ jobs:
             "$APP/Contents/MacOS/WiXis" >/tmp/wixis-demo/app.log 2>&1 &
           APP_PID=$!
           for i in $(seq 1 45); do [ -s ci/02-principal.png ] && break; sleep 1; done
+          # Los corchetes evitan que pkill se encuentre a si mismo (su propia
+          # linea de comandos contiene el texto) y mate el paso.
+          pkill -9 -P $APP_PID >/dev/null 2>&1 || true
           kill -9 $APP_PID >/dev/null 2>&1 || true
-          pkill -9 -f 'WiXis.app/Contents/MacOS/WiXis' >/dev/null 2>&1 || true
-          pkill -9 -f 'wixis.py' >/dev/null 2>&1 || true
+          pkill -9 -f '[W]iXis.app/Contents/MacOS/WiXis' >/dev/null 2>&1 || true
+          pkill -9 -f '[w]ixis[.]py' >/dev/null 2>&1 || true
           if [ -s ci/02-principal.png ]; then
             echo "captura: $(sips -g pixelWidth -g pixelHeight ci/02-principal.png | tail -2 | tr -d '\n')"
           else

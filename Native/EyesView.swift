@@ -108,8 +108,13 @@ struct MatrixEye: View {
             ctx.fill(panel, with: .color(Color.white.opacity(0.02 + 0.03 * flash)))
             ctx.stroke(panel, with: .color(Color.white.opacity(0.06 + 0.10 * flash)), lineWidth: 1)
 
+            // Los puntos se recortan al panel: antes la rejilla cuadrada asomaba
+            // por las esquinas redondeadas y se veia el borde recto.
+            var puntos = ctx
+            puntos.clip(to: panel)
+
             let n = Double(cells)
-            let step = side * 1.02 / (n - 1)
+            let step = side * 0.92 / (n - 1)
             let radius = step * (0.30 + 0.015 * flash)
             let rad = tilt * Double.pi / 180
             let openClamped = max(0.05, min(1.15, open + 0.06 * flash + 0.05 * typing))
@@ -145,7 +150,7 @@ struct MatrixEye: View {
                     let clamped = max(0.0, min(1.0, opacity))
                     let rect = CGRect(x: px - radius, y: py - radius,
                                       width: radius * 2, height: radius * 2)
-                    ctx.fill(Path(ellipseIn: rect), with: .color(Color.white.opacity(clamped)))
+                    puntos.fill(Path(ellipseIn: rect), with: .color(Color.white.opacity(clamped)))
                 }
             }
         }
