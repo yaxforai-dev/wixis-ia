@@ -83,16 +83,6 @@ jobs:
             echo "SIN captura. Log de la app:"; tail -30 /tmp/wixis-demo/app.log
           fi
 
-      - name: Guardar la captura como artifact (no va al repo)
-        if: steps.captura.outcome == 'success'
-        continue-on-error: true
-        uses: actions/upload-artifact@v4
-        with:
-          name: captura-wixis
-          path: ci/*.png
-          if-no-files-found: ignore
-          retention-days: 3
-
       - name: Resumir el resultado
         if: always()
         run: |
@@ -131,6 +121,7 @@ jobs:
           cp "$GITHUB_WORKSPACE/ci/ultimo-build.txt" "$tmp/ci/" 2>/dev/null || true
           cp "$GITHUB_WORKSPACE/ci/ultimo-build-mac.log" "$tmp/ci/" 2>/dev/null || true
           cp "$GITHUB_WORKSPACE/ci/ultimo-build-ios.log" "$tmp/ci/" 2>/dev/null || true
+          cp "$GITHUB_WORKSPACE/ci/02-principal.png" "$tmp/ci/" 2>/dev/null || true
           cd "$tmp"
           git add -A
           git -c user.name="WiXis CI" -c user.email="ci@wixis.local" \
