@@ -1,0 +1,76 @@
+name: compilar-nube
+
+# Solo a mano y solo para comprobar que compila cuando el Mac de Yitxhak esta
+# ocupado. No captura nada ni toca su maquina: corre en el Mac de la nube de GitHub.
+on:
+  workflow_dispatch:
+
+concurrency:
+  group: compilar-nube
+  cancel-in-progress: true
+
+permissions:
+  contents: write
+
+jobs:
+  compilar:
+    if: github.repository == 'yaxforai-dev/wixis-ia'
+    runs-on: macos-14
+    timeout-minutes: 25
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Compilar la app del Mac
+        id: mac
+        continue-on-error: true
+        timeout-minutes: 12
+        run: |
+          set -o pipefail
+          xcodebuild -project WiXis.xcodeproj -scheme WiXis -configuration Debug \
+            -destination 'platform=macOS' -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGN_IDENTITY="" CODE_SIGNING_REQUIRED=NO \
+            build 2>&1 | tee mac.log
+      - name: Compilar la app del iPhone
+        id: ios
+        continue-on-error: true
+        timeout-minutes: 12
+        run: |
+          set -o pipefail
+          xcodebuild -project WiXis.xcodeproj -scheme WiXisPhone -configuration Debug \
+            -destination 'generic/platform=iOS Simulator' -derivedDataPath build-ios \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGN_IDENTITY="" CODE_SIGNING_REQUIRED=NO \
+            build 2>&1 | tee ios.log
+      - name: Resumen
+        if: always()
+        timeout-minutes: 3
+        run: |
+          mkdir -p ci
+          {
+            echo "mac: ${{ steps.mac.outcome }}"
+            echo "ios: ${{ steps.ios.outcome }}"
+            echo "xcode: $(xcodebuild -version 2>/dev/null | tr '\n' ' ')"
+            echo "---- ERRORES ----"
+            grep -h 'error:' mac.log ios.log 2>/dev/null | sed 's|.*/wixis-ia/wixis-ia/||' | sort -u | head -150
+            echo "---- AVISOS ----"
+            grep -h 'warning:' mac.log ios.log 2>/dev/null | sed 's|.*/wixis-ia/wixis-ia/||' | sort -u | head -60
+          } > ci/nube.txt
+          cat ci/nube.txt
+      - name: Guardar resumen en la rama nube
+        if: always()
+        continue-on-error: true
+        timeout-minutes: 5
+        run: |
+          tmp=$(mktemp -d)
+          git clone --depth 1 --branch nube \
+            "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "$tmp" 2>/dev/null || {
+              rm -rf "$tmp"; mkdir -p "$tmp"; cd "$tmp"; git init -q
+              git remote add origin "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+            }
+          mkdir -p "$tmp/ci"
+          cp "$GITHUB_WORKSPACE/ci/nube.txt" "$tmp/ci/" 2>/dev/null || true
+          cd "$tmp" && git add -A
+          git -c user.name="WiXis CI" -c user.email="ci@wixis.local" commit -m "nube $GITHUB_SHA [skip ci]" || echo "sin cambios"
+          git rev-parse --verify HEAD >/dev/null 2>&1 && git push -f origin HEAD:nube || echo "nada que guardar"

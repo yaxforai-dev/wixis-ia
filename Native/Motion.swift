@@ -1,5 +1,27 @@
 import SwiftUI
 
+/// El idioma de movimiento de WiXis: todo lo que se mueve pasa por aqui para
+/// que la app entera se sienta de una pieza. Respuestas cortas, casi sin rebote
+/// en lo estructural, y un poco mas vivas en lo que se toca.
+enum Anim {
+    /// Cambios de estado que deben sentirse inmediatos (avisos, iconos).
+    static let snap = Animation.spring(response: 0.22, dampingFraction: 0.86)
+    /// Botones, interruptores, hover.
+    static let touch = Animation.spring(response: 0.28, dampingFraction: 0.72)
+    /// Paneles, cajones y cambios de pantalla.
+    static let panel = Animation.spring(response: 0.44, dampingFraction: 0.90)
+    /// Aparicion de contenido: mensajes, filas, tarjetas.
+    static let rise = Animation.spring(response: 0.40, dampingFraction: 0.88)
+    /// Lo que celebra algo.
+    static let pop = Animation.spring(response: 0.34, dampingFraction: 0.66)
+    /// Desvanecidos y cruces cortos.
+    static let fade = AnimationAnim.fade
+    /// Escalonado de listas: 28 ms entre elementos, con tope de 300 ms.
+    static func stagger(_ index: Int, step: Double = 0.028, tope: Double = 0.30) -> Animation {
+        rise.delay(min(Double(index) * step, tope))
+    }
+}
+
 /// Todo lo que se mueve cuando tocas algo.
 struct PressStyle: ButtonStyle {
     var scale: CGFloat = 0.955
@@ -9,7 +31,7 @@ struct PressStyle: ButtonStyle {
         configuration.label
             .scaleEffect(configuration.isPressed ? scale : 1)
             .opacity(configuration.isPressed ? dim : 1)
-            .animation(.spring(response: 0.26, dampingFraction: 0.62), value: configuration.isPressed)
+            .animation(Anim.touch, value: configuration.isPressed)
     }
 }
 
@@ -23,7 +45,7 @@ struct HoverLift: ViewModifier {
         content
             .scaleEffect(hover ? scale : 1)
             .offset(y: hover ? lift : 0)
-            .animation(.spring(response: 0.32, dampingFraction: 0.72), value: hover)
+            .animation(Anim.touch, value: hover)
             .onHover { hover = $0 }
     }
 }
@@ -41,7 +63,7 @@ struct Staggered: ViewModifier {
             .offset(y: shown ? 0 : offsetY)
             .scaleEffect(shown ? 1 : scale)
             .onAppear {
-                withAnimation(.spring(response: 0.55, dampingFraction: 0.86).delay(delay)) {
+                withAnimation(Anim.rise.delay(delay)) {
                     shown = true
                 }
             }

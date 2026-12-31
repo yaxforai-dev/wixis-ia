@@ -175,9 +175,9 @@ struct PhoneChat: View {
             if drawer {
                 Color.black.opacity(0.45)
                     .ignoresSafeArea()
-                    .onTapGesture { withAnimation(.easeOut(duration: 0.2)) { drawer = false } }
+                    .onTapGesture { withAnimation(Anim.fade) { drawer = false } }
                 PhoneDrawer(wixis: wixis, link: link) {
-                    withAnimation(.easeOut(duration: 0.2)) { drawer = false }
+                    withAnimation(Anim.fade) { drawer = false }
                 }
                 .frame(width: 290)
                 .transition(.move(edge: .leading))

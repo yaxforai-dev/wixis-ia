@@ -284,7 +284,7 @@ struct CapsuleField<Content: View>: View {
             .overlay(
                 Capsule().strokeBorder(focused ? Color.white.opacity(0.28) : Color.white.opacity(0.08), lineWidth: 1)
             )
-            .animation(.easeOut(duration: 0.2), value: focused)
+            .animation(Anim.fade, value: focused)
     }
 }
 

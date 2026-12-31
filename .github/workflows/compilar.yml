@@ -17,7 +17,7 @@ jobs:
     # Su Mac, con el runner privado que el enciende. Solo este repo.
     if: github.repository == 'yaxforai-dev/wixis-ia'
     runs-on: [self-hosted, macOS, wixis]
-    timeout-minutes: 40
+    timeout-minutes: 20
     env:
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     steps:
@@ -29,6 +29,7 @@ jobs:
       - name: Compilar la app del Mac
         id: mac
         continue-on-error: true
+        timeout-minutes: 15
         run: |
           set -o pipefail
           xcodebuild -project WiXis.xcodeproj -scheme WiXis -configuration Debug \
@@ -39,6 +40,7 @@ jobs:
       - name: Compilar la app del iPhone
         id: ios
         continue-on-error: true
+        timeout-minutes: 15
         run: |
           set -o pipefail
           xcodebuild -project WiXis.xcodeproj -scheme WiXisPhone -configuration Debug \
@@ -85,6 +87,7 @@ jobs:
 
       - name: Resumir el resultado
         if: always()
+        timeout-minutes: 3
         run: |
           mkdir -p ci
           {
@@ -109,6 +112,7 @@ jobs:
       - name: Guardar el resultado en la rama resultados (solo texto)
         if: always()
         continue-on-error: true
+        timeout-minutes: 5
         run: |
           tmp=$(mktemp -d)
           git clone --depth 1 --branch resultados \

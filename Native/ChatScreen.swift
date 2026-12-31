@@ -80,12 +80,12 @@ struct ChatScreen: View {
                 }
                 .padding(.bottom, 8)
             }
-            .animation(.spring(response: 0.42, dampingFraction: 0.9), value: panel)
+            .animation(Anim.panel, value: panel)
 
             VStack(spacing: 10) {
                 if let n = wixis.notice {
                     Button {
-                        withAnimation(.easeOut(duration: 0.2)) { wixis.notice = nil }
+                        withAnimation(Anim.fade) { wixis.notice = nil }
                     } label: {
                         WXInlineStatus(text: n, done: n.hasPrefix("adjuntado"))
                     }
@@ -97,7 +97,7 @@ struct ChatScreen: View {
                 if let e = wixis.error {
                     VStack(spacing: 10) {
                         NoticeCard(text: e, kind: .error) {
-                            withAnimation(.easeOut(duration: 0.2)) { wixis.error = nil }
+                            withAnimation(Anim.fade) { wixis.error = nil }
                         }
                         SecondaryButton(title: "reintentar") {
                             Task { await wixis.waitForServer() }
@@ -112,8 +112,8 @@ struct ChatScreen: View {
             .padding(.horizontal, 24)
             .padding(.bottom, 104)
             .frame(maxHeight: .infinity, alignment: .bottom)
-            .animation(.spring(response: 0.42, dampingFraction: 0.85), value: wixis.notice)
-            .animation(.spring(response: 0.42, dampingFraction: 0.85), value: wixis.error)
+            .animation(Anim.snap, value: wixis.notice)
+            .animation(Anim.snap, value: wixis.error)
             .zIndex(2)
 
             if let a = wixis.approval {
@@ -171,10 +171,10 @@ struct ChatScreen: View {
             if case let .success(urls) = result { wixis.attach(urls) }
         }
         #endif
-        .animation(.spring(response: 0.44, dampingFraction: 0.86), value: panel)
-        .animation(.easeInOut(duration: 0.25), value: wixis.approval?.id)
-        .animation(.easeInOut(duration: 0.35), value: showOnboarding)
-        .animation(.spring(response: 0.4, dampingFraction: 0.85), value: wixis.messages.count)
+        .animation(Anim.panel, value: panel)
+        .animation(Anim.fade, value: wixis.approval?.id)
+        .animation(Anim.panel, value: showOnboarding)
+        .animation(Anim.rise, value: wixis.messages.count)
         .task {
             await wixis.waitForServer()
             showOnboarding = wixis.serverReady && !(wixis.config.onboarded ?? false)
@@ -292,7 +292,7 @@ struct ChatScreen: View {
         .padding(.top, compact ? 10 : 18)
         .padding(.bottom, compact ? 4 : 10)
         .frame(maxWidth: .infinity)
-        .animation(.spring(response: 0.5, dampingFraction: 0.86), value: compact)
+        .animation(Anim.panel, value: compact)
     }
 
     private var transcript: some View {
@@ -361,9 +361,9 @@ struct ChatScreen: View {
                 }
                 .padding(.top, 26)
                 .padding(.bottom, 16)
-                .animation(.spring(response: 0.45, dampingFraction: 0.88), value: wixis.messages.count)
-                .animation(.easeInOut(duration: 0.25), value: wixis.thinking)
-                .animation(.easeInOut(duration: 0.3), value: wixis.serverReady)
+                .animation(Anim.rise, value: wixis.messages.count)
+                .animation(Anim.fade, value: wixis.thinking)
+                .animation(Anim.fade, value: wixis.serverReady)
             }
             .overlay(alignment: .top) {
                 LinearGradient(colors: [Color.black, Color.black.opacity(0.75), Color.black.opacity(0)],
@@ -372,7 +372,7 @@ struct ChatScreen: View {
                     .allowsHitTesting(false)
             }
             .onChange(of: wixis.messages.count) { _, _ in
-                withAnimation(.spring(response: 0.5, dampingFraction: 0.9)) {
+                withAnimation(Anim.panel) {
                     proxy.scrollTo("bottom", anchor: .bottom)
                 }
             }
@@ -462,7 +462,7 @@ struct ChatScreen: View {
         HStack(spacing: 10) {
             // Panel propio de la app, con su animacion: nada de menus del sistema.
             Button {
-                withAnimation(.spring(response: 0.40, dampingFraction: 0.74)) { attachOpen.toggle() }
+                withAnimation(Anim.touch) { attachOpen.toggle() }
             } label: {
                 ZStack {
                     Circle().fill(Color.white.opacity(attachOpen ? 0.11 : 0.05))
@@ -532,15 +532,15 @@ struct ChatScreen: View {
             HStack(spacing: 10) {
                 attachRow("photo.on.rectangle", "fotos y archivos") {
                     pickFiles()
-                    withAnimation(.spring(response: 0.35, dampingFraction: 0.85)) { attachOpen = false }
+                    withAnimation(Anim.touch) { attachOpen = false }
                 }
                 attachRow("folder", "carpeta") {
                     pickFolder()
-                    withAnimation(.spring(response: 0.35, dampingFraction: 0.85)) { attachOpen = false }
+                    withAnimation(Anim.touch) { attachOpen = false }
                 }
                 if !wixis.adjuntos.isEmpty || !wixis.carpeta.isEmpty {
                     attachRow("xmark", "quitar") {
-                        withAnimation(.spring(response: 0.35, dampingFraction: 0.85)) {
+                        withAnimation(Anim.touch) {
                             wixis.adjuntos = []
                             wixis.carpeta = ""
                             attachOpen = false
@@ -597,7 +597,7 @@ struct ChatScreen: View {
     }
 
     private func open(_ p: PanelKind) {
-        withAnimation(.spring(response: 0.44, dampingFraction: 0.86)) { panel = p }
+        withAnimation(Anim.panel) { panel = p }
     }
 
     private func startCycle() {
@@ -657,7 +657,7 @@ struct ApprovalCard: View {
         .scaleEffect(appear ? 1 : 0.96)
         .opacity(appear ? 1 : 0)
         .onAppear {
-            withAnimation(.spring(response: 0.5, dampingFraction: 0.8)) { appear = true }
+            withAnimation(Anim.pop) { appear = true }
         }
     }
 }

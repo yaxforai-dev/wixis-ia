@@ -173,7 +173,7 @@ struct FacesPanel: View {
                 .padding(.bottom, 8)
             ForEach(materials, id: \.self) { m in
                 Button {
-                    withAnimation(.spring(response: 0.3, dampingFraction: 0.8)) {
+                    withAnimation(Anim.snap) {
                         wixis.faceMaterial = m
                         // elegir material es elegir el personaje: si no, no se ve nada
                         wixis.faceStyle = "moodbots"
@@ -253,7 +253,7 @@ struct FacesPanel: View {
                 .padding(.bottom, 4)
             ForEach(colors, id: \.self) { hex in
                 Button {
-                    withAnimation(.spring(response: 0.3, dampingFraction: 0.8)) { wixis.faceColor = hex }
+                    withAnimation(Anim.snap) { wixis.faceColor = hex }
                     Task { await wixis.save(["face_color": hex]) }
                 } label: {
                     Circle()
@@ -494,7 +494,7 @@ struct ConnectorsPanel: View {
         let isSelected = selected == item.id
 
         return Button {
-            withAnimation(.spring(response: 0.3, dampingFraction: 0.8)) {
+            withAnimation(Anim.snap) {
                 selected = isSelected ? nil : item.id
             }
         } label: {

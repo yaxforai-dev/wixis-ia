@@ -7,19 +7,41 @@ import AppKit
 /// la app se dibuja a si misma en un PNG y se cierra. Sin esa variable no hace nada.
 enum Captura {
     static func instalarSiSePide() {
-        guard let ruta = ProcessInfo.processInfo.environment["WIXIS_CAPTURA"], !ruta.isEmpty else { return }
-        let espera = Double(ProcessInfo.processInfo.environment["WIXIS_CAPTURA_ESPERA"] ?? "5") ?? 5
+        let entorno = ProcessInfo.processInfo.environment
+        guard let ruta = entorno["WIXIS_CAPTURA"], !ruta.isEmpty else { return }
+        let espera = Double(entorno["WIXIS_CAPTURA_ESPERA"] ?? "5") ?? 5
+        // Con FOTOGRAMAS > 1 se saca una serie (para poder juzgar animaciones en
+        // el Mac de compilacion): deja la ventana avanzar entre foto y foto.
+        let cuantos = max(1, Int(entorno["WIXIS_CAPTURA_FOTOGRAMAS"] ?? "1") ?? 1)
+        let intervalo = max(0.02, Double(entorno["WIXIS_CAPTURA_INTERVALO"] ?? "0.09") ?? 0.09)
         DispatchQueue.main.asyncAfter(deadline: .now() + espera) {
-            if let ventana = NSApp.windows.first(where: { $0.isVisible }), let vista = ventana.contentView {
-                let caja = vista.bounds
-                if caja.width > 1, caja.height > 1, let rep = vista.bitmapImageRepForCachingDisplay(in: caja) {
-                    vista.cacheDisplay(in: caja, to: rep)
-                    if let datos = rep.representation(using: .png, properties: [:]) {
-                        try? datos.write(to: URL(fileURLWithPath: ruta))
-                    }
+            for k in 0..<cuantos {
+                let destino: String
+                if cuantos <= 1 {
+                    destino = ruta
+                } else {
+                    let base = (ruta as NSString).deletingPathExtension
+                    destino = "\(base)-\(k + 1).png"
+                }
+                escribir(destino)
+                if k < cuantos - 1 {
+                    // Deja correr el run loop: asi la animacion avanza de verdad.
+                    RunLoop.current.run(until: Date().addingTimeInterval(intervalo))
                 }
             }
             NSApp.terminate(nil)
+        }
+    }
+
+    private static func escribir(_ ruta: String) {
+        guard let ventana = NSApp.windows.first(where: { $0.isVisible }),
+              let vista = ventana.contentView else { return }
+        let caja = vista.bounds
+        guard caja.width > 1, caja.height > 1,
+              let rep = vista.bitmapImageRepForCachingDisplay(in: caja) else { return }
+        vista.cacheDisplay(in: caja, to: rep)
+        if let datos = rep.representation(using: .png, properties: [:]) {
+            try? datos.write(to: URL(fileURLWithPath: ruta))
         }
     }
 }

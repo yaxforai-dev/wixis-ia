@@ -75,8 +75,8 @@ struct OnboardingView: View {
             .opacity(leaving ? 0 : 1)
             .scaleEffect(leaving ? 1.03 : 1)
         }
-        .animation(.spring(response: 0.55, dampingFraction: 0.86), value: step)
-        .animation(.easeInOut(duration: 0.35), value: leaving)
+        .animation(Anim.rise, value: step)
+        .animation(Anim.panel, value: leaving)
     }
 
     private var progress: some View {
@@ -138,7 +138,7 @@ struct OnboardingView: View {
                         .transition(.opacity.combined(with: .offset(y: -6)))
                 }
             }
-            .animation(.easeInOut(duration: 0.25), value: errorText)
+            .animation(Anim.fade, value: errorText)
         case 3:
             VStack(spacing: 20) {
                 header("entra con tu cuenta", eyes: "idle")
@@ -278,7 +278,7 @@ struct OnboardingView: View {
         }
         .padding(.horizontal, 34)
         .padding(.bottom, 34)
-        .animation(.spring(response: 0.4, dampingFraction: 0.85), value: step)
+        .animation(Anim.rise, value: step)
     }
 
     private var canAdvance: Bool {
@@ -320,7 +320,7 @@ struct OnboardingView: View {
                 "personality_custom": custom,
                 "assistant_name": assistant.isEmpty ? "WiXis" : assistant,
             ])
-            withAnimation(.easeInOut(duration: 0.3)) { leaving = true }
+            withAnimation(Anim.fade) { leaving = true }
             try? await Task.sleep(nanoseconds: 260_000_000)
             done()
         }
