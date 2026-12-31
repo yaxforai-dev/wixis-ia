@@ -15,9 +15,8 @@ permissions:
 jobs:
   compilar:
     if: github.repository == 'yaxforai-dev/wixis-ia'
-    # Mac gratis de GitHub (repo publico). Cuando su runner este listo, se cambia
-    # esta linea por:  runs-on: [self-hosted, macOS]
-    runs-on: macos-14
+    # Su Mac, con el runner privado que el enciende.
+    runs-on: [self-hosted, macOS, wixis]
     timeout-minutes: 40
     env:
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
