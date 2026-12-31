@@ -46,29 +46,20 @@ jobs:
             CODE_SIGNING_ALLOWED=NO CODE_SIGN_IDENTITY="" CODE_SIGNING_REQUIRED=NO \
             build 2>&1 | tee ios.log
 
-      # Dos capturas desde estado LIMPIO (HOME temporal): la pantalla de inicio y
-      # la principal con un config de mentira, sin claves ni datos suyos. Las hace
-      # la propia app dibujandose (no hace falta permiso de Grabacion de pantalla).
+      # Captura de la pantalla PRINCIPAL desde estado limpio: HOME temporal y un
+      # config de mentira sin claves ni datos suyos. La hace la propia app
+      # dibujandose (no hace falta permiso de Grabacion de pantalla).
       - name: Abrir la app limpia y capturarla
         id: captura
         if: steps.mac.outcome == 'success'
         continue-on-error: true
+        timeout-minutes: 4
         run: |
           mkdir -p ci
           APP="build/Build/Products/Debug/WiXis.app"
           if [ ! -d "$APP" ]; then echo "no hay app compilada"; exit 0; fi
-          rm -f ci/01-inicio.png ci/02-principal.png
-
-          echo "== 1. pantalla de inicio"
-          rm -rf /tmp/wixis-demo && mkdir -p /tmp/wixis-demo
-          HOME=/tmp/wixis-demo WIXIS_CAPTURA="$PWD/ci/01-inicio.png" WIXIS_CAPTURA_ESPERA=8 \
-            "$APP/Contents/MacOS/WiXis" >/tmp/wixis-demo/app1.log 2>&1 &
-          for i in $(seq 1 40); do [ -s ci/01-inicio.png ] && break; sleep 1; done
-          pkill -f 'WiXis.app/Contents/MacOS/WiXis' >/dev/null 2>&1 || true
-          sleep 2
-
-          echo "== 2. pantalla principal (config de mentira, sin claves)"
-          mkdir -p /tmp/wixis-demo/.wixis
+          rm -f ci/02-principal.png
+          rm -rf /tmp/wixis-demo && mkdir -p /tmp/wixis-demo/.wixis
           cat > /tmp/wixis-demo/.wixis/config.json <<'JSON'
           {"onboarded": true, "name": "Demo", "age": 20, "assistant_name": "WiXis",
            "personality": "neutro", "api_key": "", "provider": "nvidia",
@@ -77,15 +68,17 @@ jobs:
            "always_allow": [], "allow_lan": false, "pair_code": ""}
           JSON
           HOME=/tmp/wixis-demo WIXIS_CAPTURA="$PWD/ci/02-principal.png" WIXIS_CAPTURA_ESPERA=12 \
-            "$APP/Contents/MacOS/WiXis" >/tmp/wixis-demo/app2.log 2>&1 &
-          for i in $(seq 1 50); do [ -s ci/02-principal.png ] && break; sleep 1; done
-          pkill -f 'WiXis.app/Contents/MacOS/WiXis' >/dev/null 2>&1 || true
-
-          for f in ci/01-inicio.png ci/02-principal.png; do
-            if [ -s "$f" ]; then echo "$f: $(sips -g pixelWidth -g pixelHeight "$f" | tail -2 | tr -d '\n')";
-            else echo "$f: NO"; fi
-          done
-          tail -5 /tmp/wixis-demo/app2.log 2>/dev/null || true
+            "$APP/Contents/MacOS/WiXis" >/tmp/wixis-demo/app.log 2>&1 &
+          APP_PID=$!
+          for i in $(seq 1 45); do [ -s ci/02-principal.png ] && break; sleep 1; done
+          kill -9 $APP_PID >/dev/null 2>&1 || true
+          pkill -9 -f 'WiXis.app/Contents/MacOS/WiXis' >/dev/null 2>&1 || true
+          pkill -9 -f 'wixis.py' >/dev/null 2>&1 || true
+          if [ -s ci/02-principal.png ]; then
+            echo "captura: $(sips -g pixelWidth -g pixelHeight ci/02-principal.png | tail -2 | tr -d '\n')"
+          else
+            echo "SIN captura. Log de la app:"; tail -30 /tmp/wixis-demo/app.log
+          fi
 
       - name: Guardar la captura como artifact (no va al repo)
         if: steps.captura.outcome == 'success'
