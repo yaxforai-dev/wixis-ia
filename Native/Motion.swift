@@ -15,7 +15,7 @@ enum Anim {
     /// Lo que celebra algo.
     static let pop = Animation.spring(response: 0.34, dampingFraction: 0.66)
     /// Desvanecidos y cruces cortos.
-    static let fade = AnimationAnim.fade
+    static let fade = Animation.easeOut(duration: 0.18)
     /// Escalonado de listas: 28 ms entre elementos, con tope de 300 ms.
     static func stagger(_ index: Int, step: Double = 0.028, tope: Double = 0.30) -> Animation {
         rise.delay(min(Double(index) * step, tope))
