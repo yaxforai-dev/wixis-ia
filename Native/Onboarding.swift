@@ -103,7 +103,7 @@ struct OnboardingView: View {
         case 0:
             VStack(spacing: 26) {
                 EyesView(state: "excited", flashCount: flash)
-                    .frame(width: 300, height: 140)
+                    .frame(width: 380, height: 176)
                     .staggered(0.0, y: 16)
                 RevealText(text: "Bienvenido a WiXis")
                 Text("vivo en tu mac. miro, hablo y hago cosas por ti,\nsiempre con tu permiso.")
@@ -276,6 +276,10 @@ struct OnboardingView: View {
                 .hoverLift(1.03, lift: -1)
             }
         }
+        // La botonera vive en la misma columna que el texto: antes el "continuar"
+        // colgaba de la esquina de la ventana y no componia con el bloque.
+        .frame(maxWidth: 460)
+        .frame(maxWidth: .infinity)
         .padding(.horizontal, 34)
         .padding(.bottom, 34)
         .animation(Anim.rise, value: step)
