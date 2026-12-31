@@ -1,15 +1,17 @@
-commit: e530b9021a496448e342f21a5f2321db84dc2c0d
-fecha: 2026-12-31 17:35:37 CET
+commit: 6e1bc41eb7fefa2b4e92b80e214aca3deea93935
+fecha: 2026-12-31 17:40:37 CET
 mac: success
-ios: success
+ios: failure
 captura: success
 xcode: Xcode 27.2 Build version 27B52 
 swift: swift-driver version: 1.168.6 Apple Swift version 6.4.2 (swiftlang-6.4.2.1.9 clang-2100.4.1.1)
 errores-mac: 0
 0
-errores-ios: 0
-0
+errores-ios: 3
 ---- ERRORES ----
+<unknown>:0: error: failed writing unit data: failed to create temporary file: /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build-ios/Index.noindex/DataStore/v5/_LocationEssentials-2TH19EUX9QP791W2OANC4JK6P.pcm-1Z9HB8C9QC7I3-2cd05924
+<unknown>:0: error: failed writing unit data: failed to create temporary file: /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build-ios/Index.noindex/DataStore/v5/CoreLocation-BBRIUOO81SFILNNT8WBU70ZH.pcm-32IT9WUL40G7U-5a8f9c43
+<unknown>:0: error: failed writing unit data: failed to create temporary file: /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/build-ios/Index.noindex/DataStore/v5/QuartzCore-5OLTBJGEDXQ0JVMUD57CY6R05.pcm-4YKE20I8J5LG-89527ad9
 ---- AVISOS ----
     |                                                                           `- warning: passing non-Sendable parameter 'respuesta' to function expecting a '@Sendable' closure
     |                                     `- warning: result of call to 'run(resultType:body:)' is unused [#NoUsage]
@@ -17,5 +19,4 @@ errores-ios: 0
 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/Model.swift:431:37: warning: result of call to 'run(resultType:body:)' is unused [#NoUsage]
 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/ScreenReader.swift:12:16: warning: 'CGWindowListCreateImage' was deprecated in macOS 14.0: Please use ScreenCaptureKit instead. [#DeprecatedDeclaration]
 /Users/yitzhak/actions-runner-wixis/_work/wixis-ia/wixis-ia/Native/Speech.swift:17:75: warning: passing non-Sendable parameter 'respuesta' to function expecting a '@Sendable' closure
-2026-12-31 17:35:02.134 appintentsmetadataprocessor[69651:2051788] warning: Metadata extraction skipped, no AppIntents.framework dependency found
-2026-12-31 17:35:23.983 appintentsmetadataprocessor[69870:2052907] warning: Metadata extraction skipped, no AppIntents.framework dependency found
+2026-12-31 17:36:52.809 appintentsmetadataprocessor[70379:2055767] warning: Metadata extraction skipped, no AppIntents.framework dependency found
