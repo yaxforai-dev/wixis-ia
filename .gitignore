@@ -1,0 +1,8 @@
+# Nada de esto viaja al repositorio.
+server/config.json
+build/
+build-ios/
+DerivedData/
+*.log
+.DS_Store
+__pycache__/

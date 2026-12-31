@@ -1,0 +1,440 @@
+{
+ "version": 3,
+ "updated": "2026-12-31",
+ "nota": "Conectores con acciones reales. Los que solo abrian la app se quitaron.",
+ "connectors": [
+  {
+   "id": "recordatorios",
+   "name": "recordatorios",
+   "detail": "crea, completa y borra recordatorios de verdad",
+   "check": {
+    "type": "file_exists",
+    "path": "/Applications/Reminders.app"
+   },
+   "action": {
+    "type": "control",
+    "app": "recordatorios"
+   },
+   "actions": [
+    {
+     "id": "listar",
+     "desc": "lista los recordatorios pendientes",
+     "args": {}
+    },
+    {
+     "id": "crear",
+     "desc": "crea un recordatorio",
+     "args": {
+      "titulo": "texto",
+      "notas": "texto (opcional)",
+      "fecha": "YYYY-MM-DD HH:MM (opcional)"
+     }
+    },
+    {
+     "id": "completar",
+     "desc": "marca un recordatorio como hecho",
+     "args": {
+      "titulo": "texto exacto"
+     }
+    },
+    {
+     "id": "borrar",
+     "desc": "borra un recordatorio",
+     "args": {
+      "titulo": "texto exacto"
+     }
+    }
+   ]
+  },
+  {
+   "id": "notas",
+   "name": "notas",
+   "detail": "escribe, busca y amplia notas",
+   "check": {
+    "type": "file_exists",
+    "path": "/Applications/Notes.app"
+   },
+   "action": {
+    "type": "control",
+    "app": "notas"
+   },
+   "actions": [
+    {
+     "id": "listar",
+     "desc": "lista tus notas",
+     "args": {}
+    },
+    {
+     "id": "crear",
+     "desc": "crea una nota",
+     "args": {
+      "titulo": "texto",
+      "cuerpo": "texto"
+     }
+    },
+    {
+     "id": "buscar",
+     "desc": "busca notas que mencionan algo",
+     "args": {
+      "texto": "texto"
+     }
+    },
+    {
+     "id": "anadir",
+     "desc": "anade texto al final de una nota",
+     "args": {
+      "titulo": "texto exacto",
+      "texto": "texto"
+     }
+    }
+   ]
+  },
+  {
+   "id": "calendario",
+   "name": "calendario",
+   "detail": "crea eventos y mira los de hoy",
+   "check": {
+    "type": "file_exists",
+    "path": "/Applications/Calendar.app"
+   },
+   "action": {
+    "type": "control",
+    "app": "calendario"
+   },
+   "actions": [
+    {
+     "id": "hoy",
+     "desc": "eventos de hoy",
+     "args": {}
+    },
+    {
+     "id": "crear",
+     "desc": "crea un evento",
+     "args": {
+      "titulo": "texto",
+      "fecha": "YYYY-MM-DD",
+      "hora": "HH:MM",
+      "minutos": "numero"
+     }
+    }
+   ]
+  },
+  {
+   "id": "finder",
+   "name": "finder",
+   "detail": "lista, abre, crea y mueve archivos y carpetas",
+   "check": {
+    "type": "file_exists",
+    "path": "/Applications/Finder.app"
+   },
+   "action": {
+    "type": "control",
+    "app": "finder"
+   },
+   "actions": [
+    {
+     "id": "listar",
+     "desc": "lista una carpeta",
+     "args": {
+      "ruta": "ruta"
+     }
+    },
+    {
+     "id": "abrir",
+     "desc": "abre una ruta en el Finder",
+     "args": {
+      "ruta": "ruta"
+     }
+    },
+    {
+     "id": "carpeta",
+     "desc": "crea una carpeta",
+     "args": {
+      "ruta": "ruta"
+     }
+    },
+    {
+     "id": "mover",
+     "desc": "mueve o renombra",
+     "args": {
+      "origen": "ruta",
+      "destino": "ruta"
+     }
+    }
+   ]
+  },
+  {
+   "id": "xcode",
+   "name": "xcode",
+   "detail": "abre proyectos y compila de verdad",
+   "check": {
+    "type": "file_exists",
+    "path": "/Applications/Xcode.app"
+   },
+   "action": {
+    "type": "control",
+    "app": "xcode"
+   },
+   "actions": [
+    {
+     "id": "abrir",
+     "desc": "abre un proyecto",
+     "args": {
+      "ruta": "ruta .xcodeproj/.xcworkspace"
+     }
+    },
+    {
+     "id": "compilar",
+     "desc": "compila el proyecto y devuelve los errores",
+     "args": {
+      "ruta": "ruta",
+      "esquema": "nombre del esquema (opcional)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "spotify",
+   "name": "spotify",
+   "detail": "pone musica, cambia de cancion y hace listas",
+   "check": {
+    "type": "file_exists",
+    "path": "/Applications/Spotify.app"
+   },
+   "action": {
+    "type": "control",
+    "app": "spotify"
+   },
+   "actions": [
+    {
+     "id": "estado",
+     "desc": "que suena ahora",
+     "args": {}
+    },
+    {
+     "id": "play",
+     "desc": "reanuda",
+     "args": {}
+    },
+    {
+     "id": "pause",
+     "desc": "pausa",
+     "args": {}
+    },
+    {
+     "id": "siguiente",
+     "desc": "siguiente cancion",
+     "args": {}
+    },
+    {
+     "id": "anterior",
+     "desc": "cancion anterior",
+     "args": {}
+    },
+    {
+     "id": "volumen",
+     "desc": "cambia el volumen",
+     "args": {
+      "nivel": "0-100"
+     }
+    },
+    {
+     "id": "buscar",
+     "desc": "busca canciones (necesita cuenta conectada)",
+     "args": {
+      "texto": "texto"
+     }
+    },
+    {
+     "id": "crear_lista",
+     "desc": "crea una playlist en tu cuenta",
+     "args": {
+      "nombre": "texto"
+     }
+    },
+    {
+     "id": "anadir",
+     "desc": "anade canciones a una playlist",
+     "args": {
+      "lista": "id de la lista",
+      "uris": [
+       "spotify:track:..."
+      ]
+     }
+    },
+    {
+     "id": "mis_listas",
+     "desc": "tus playlists",
+     "args": {}
+    },
+    {
+     "id": "favoritos",
+     "desc": "tus canciones guardadas",
+     "args": {}
+    },
+    {
+     "id": "guardar",
+     "desc": "guarda canciones en favoritos",
+     "args": {
+      "ids": [
+       "id de cancion"
+      ]
+     }
+    },
+    {
+     "id": "lanzamientos",
+     "desc": "radar de lanzamientos nuevos",
+     "args": {}
+    },
+    {
+     "id": "tocar_lista",
+     "desc": "reproduce una playlist por id o uri",
+     "args": {
+      "lista": "id o spotify:playlist:..."
+     }
+    }
+   ]
+  },
+  {
+   "id": "musica",
+   "name": "musica",
+   "detail": "controla la app Musica",
+   "check": {
+    "type": "file_exists",
+    "path": "/Applications/Music.app"
+   },
+   "action": {
+    "type": "control",
+    "app": "musica"
+   },
+   "actions": [
+    {
+     "id": "estado",
+     "desc": "que suena",
+     "args": {}
+    },
+    {
+     "id": "play",
+     "desc": "reproduce",
+     "args": {}
+    },
+    {
+     "id": "pause",
+     "desc": "pausa",
+     "args": {}
+    },
+    {
+     "id": "siguiente",
+     "desc": "siguiente",
+     "args": {}
+    }
+   ]
+  },
+  {
+   "id": "github",
+   "name": "github",
+   "detail": "lee repos, archivos, issues y pull requests de verdad",
+   "check": {
+    "type": "always"
+   },
+   "action": {
+    "type": "control",
+    "app": "github"
+   },
+   "actions": [
+    {
+     "id": "repo",
+     "desc": "ficha de un repo",
+     "args": {
+      "repo": "dueno/nombre"
+     }
+    },
+    {
+     "id": "archivos",
+     "desc": "lista una carpeta del repo",
+     "args": {
+      "repo": "dueno/nombre",
+      "ruta": "ruta (opcional)"
+     }
+    },
+    {
+     "id": "archivo",
+     "desc": "lee un archivo del repo",
+     "args": {
+      "repo": "dueno/nombre",
+      "ruta": "ruta"
+     }
+    },
+    {
+     "id": "issues",
+     "desc": "issues abiertas",
+     "args": {
+      "repo": "dueno/nombre",
+      "estado": "open/closed (opcional)"
+     }
+    },
+    {
+     "id": "prs",
+     "desc": "pull requests",
+     "args": {
+      "repo": "dueno/nombre",
+      "estado": "open/closed (opcional)"
+     }
+    },
+    {
+     "id": "buscar",
+     "desc": "busca repositorios",
+     "args": {
+      "texto": "texto"
+     }
+    }
+   ]
+  },
+  {
+   "id": "whatsapp",
+   "name": "whatsapp",
+   "detail": "manda mensajes por WhatsApp desde tu Mac",
+   "check": {
+    "type": "file_exists",
+    "path": "/Applications/WhatsApp.app"
+   },
+   "action": {
+    "type": "control",
+    "app": "whatsapp"
+   },
+   "actions": [
+    {
+     "id": "enviar",
+     "desc": "manda un mensaje a un contacto",
+     "args": {
+      "contacto": "nombre exacto del chat",
+      "mensaje": "texto"
+     }
+    }
+   ]
+  },
+  {
+   "id": "telegram",
+   "name": "telegram",
+   "detail": "manda mensajes por Telegram desde tu Mac",
+   "check": {
+    "type": "file_exists",
+    "path": "/Applications/Telegram.app"
+   },
+   "action": {
+    "type": "control",
+    "app": "telegram"
+   },
+   "actions": [
+    {
+     "id": "enviar",
+     "desc": "manda un mensaje a un contacto",
+     "args": {
+      "contacto": "nombre exacto del chat",
+      "mensaje": "texto"
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,123 @@
+name: compilar
+
+on:
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+
+concurrency:
+  group: compilar-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: write
+
+jobs:
+  compilar:
+    if: github.repository == 'yaxforai-dev/wixis-ia'
+    # Mac gratis de GitHub (repo publico). Cuando su runner este listo, se cambia
+    # esta linea por:  runs-on: [self-hosted, macOS]
+    runs-on: macos-14
+    timeout-minutes: 40
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - name: Traer el codigo
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Compilar la app del Mac
+        id: mac
+        continue-on-error: true
+        run: |
+          set -o pipefail
+          xcodebuild -project WiXis.xcodeproj -scheme WiXis -configuration Debug \
+            -destination 'platform=macOS' -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGN_IDENTITY="" CODE_SIGNING_REQUIRED=NO \
+            build 2>&1 | tee mac.log
+
+      - name: Compilar la app del iPhone
+        id: ios
+        continue-on-error: true
+        run: |
+          set -o pipefail
+          xcodebuild -project WiXis.xcodeproj -scheme WiXisPhone -configuration Debug \
+            -destination 'generic/platform=iOS Simulator' -derivedDataPath build-ios \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGN_IDENTITY="" CODE_SIGNING_REQUIRED=NO \
+            build 2>&1 | tee ios.log
+
+      - name: Abrir la app y sacar una captura
+        id: captura
+        if: steps.mac.outcome == 'success'
+        continue-on-error: true
+        run: |
+          mkdir -p ci
+          APP="build/Build/Products/Debug/WiXis.app"
+          if [ ! -d "$APP" ]; then echo "no hay app compilada en $APP"; exit 0; fi
+          open "$APP" || true
+          sleep 8
+          # Solo la ventana de WiXis: nada del escritorio, ni chats ni carpetas.
+          ID=$(swift ci/ventana.swift 2>/dev/null | head -1)
+          echo "ventana: ${ID:-no encontrada}"
+          if [ -n "${ID:-}" ]; then
+            screencapture -x -o -l "$ID" ci/ultima-captura.png && echo "captura de la ventana $ID"
+            PX=$(sips -g pixelWidth -g pixelHeight ci/ultima-captura.png 2>/dev/null | awk '/pixel/ {printf "%s ", $2}')
+            BYTES=$(stat -f%z ci/ultima-captura.png 2>/dev/null || echo 0)
+            echo "captura: $PX ($BYTES bytes)"
+            if [ "${BYTES:-0}" -lt 20000 ]; then
+              echo "la captura sale vacia: no la guardo"
+              rm -f ci/ultima-captura.png
+            fi
+          else
+            echo "sin ventana: no capturo nada"
+          fi
+          osascript -e 'tell application "WiXis" to quit' >/dev/null 2>&1 || true
+
+      - name: Resumir el resultado
+        if: always()
+        run: |
+          mkdir -p ci
+          {
+            echo "commit: $GITHUB_SHA"
+            echo "fecha: $(date '+%Y-%m-%d %H:%M:%S %Z')"
+            echo "mac: ${{ steps.mac.outcome }}"
+            echo "ios: ${{ steps.ios.outcome }}"
+            echo "captura: ${{ steps.captura.outcome }}"
+            echo "xcode: $(xcodebuild -version 2>/dev/null | tr '\n' ' ')"
+            echo "swift: $(swift --version 2>&1 | head -1)"
+            echo "errores-mac: $(grep -c 'error:' mac.log 2>/dev/null || echo 0)"
+            echo "errores-ios: $(grep -c 'error:' ios.log 2>/dev/null || echo 0)"
+            echo "---- ERRORES ----"
+            grep -h 'error:' mac.log ios.log 2>/dev/null | sed 's|.*/app2/||' | sort -u | head -150
+            echo "---- AVISOS ----"
+            grep -h 'warning:' mac.log ios.log 2>/dev/null | sed 's|.*/app2/||' | sort -u | head -80
+          } > ci/ultimo-build.txt
+          head -c 400000 mac.log > ci/ultimo-build-mac.log 2>/dev/null || true
+          head -c 200000 ios.log > ci/ultimo-build-ios.log 2>/dev/null || true
+          cat ci/ultimo-build.txt
+
+      - name: Guardar el resultado en la rama resultados
+        if: always()
+        continue-on-error: true
+        run: |
+          tmp=$(mktemp -d)
+          git clone --depth 1 --branch resultados \
+            "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "$tmp" 2>/dev/null || {
+              rm -rf "$tmp"; mkdir -p "$tmp"; cd "$tmp"
+              git init -q
+              git remote add origin "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+            }
+          mkdir -p "$tmp/ci"
+          cp ci/* "$tmp/ci/" 2>/dev/null || true
+          cd "$tmp"
+          git add -A
+          git -c user.name="WiXis CI" -c user.email="ci@wixis.local" \
+            commit -m "resultado $GITHUB_SHA [skip ci]" || echo "sin cambios que guardar"
+          git push -f origin HEAD:resultados
+
+      - name: Fallar si algo no compilo
+        if: steps.mac.outcome != 'success' || steps.ios.outcome != 'success'
+        run: |
+          echo "Mac: ${{ steps.mac.outcome }}  iPhone: ${{ steps.ios.outcome }}"
+          exit 1

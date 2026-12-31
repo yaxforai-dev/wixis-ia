@@ -1,0 +1,30 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+html,body{margin:0;background:#050505;color:#fff}
+#g{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:10px;padding:14px}
+.c{position:relative;height:92px;background:rgba(255,255,255,.03);border-radius:14px;overflow:hidden}
+.s{position:absolute;left:6px;top:6px;width:80px;height:80px}
+</style></head><body><div id="g"></div>
+<script src="defs.js"></script><script src="bundle.js"></script>
+<script>
+var LOG=[];
+function dump(){var p=document.getElementById('diag');if(!p){p=document.createElement('pre');p.id='diag';document.body.appendChild(p);}p.textContent=LOG.join('\n');}
+window.onerror=function(m,u,l,c){LOG.push('onerror '+m+' @'+l);dump();};
+var g=document.getElementById('g');
+var cell=document.createElement('div');cell.className='c';cell.id='cell1';
+var box=document.createElement('div');box.className='s';box.id='box1';
+cell.appendChild(box);g.appendChild(cell);
+setTimeout(function(){
+  try{
+    LOG.push('caja '+box.clientWidth+'x'+box.clientHeight);
+    LOG.push('show '+WiXis.show('box1','bear','fluffy','#ef4568','idle'));
+    LOG.push('canvas '+document.querySelectorAll('canvas').length);
+    LOG.push('html de la caja: '+(box.innerHTML.slice(0,120)||'(vacio)'));
+    // y ahora sin la celda, como en la fila
+    var libre=document.createElement('div');libre.style.width='150px';libre.style.height='150px';libre.id='libre';document.body.appendChild(libre);
+    LOG.push('show libre '+WiXis.show('libre','bear','fluffy','#ef4568','idle'));
+    LOG.push('canvas total '+document.querySelectorAll('canvas').length);
+  }catch(e){LOG.push('EXC '+(e&&e.stack?e.stack:e));}
+  dump();
+},600);
+</script></body></html>

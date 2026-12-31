@@ -1,0 +1,37 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+html,body{margin:0;height:100%;background:transparent;overflow:hidden}
+body{display:flex;align-items:center;justify-content:center}
+/* El motor coloca la figura por el ANCHO del contenedor, asi que en una vista mas
+   ancha que alta se salia por abajo y se veia el corte recto. El lienzo es un
+   cuadrado con un margen: cabe entera en cualquier proporcion y queda sitio para
+   el pelo y el movimiento. */
+#stage{width:calc(min(100vw, 100vh) - 10px);height:calc(min(100vw, 100vh) - 10px)}
+canvas{display:block}
+</style>
+</head><body><div id="stage"></div>
+<script>
+// La cara grande no necesita 3x: con el pixel ratio capado el lienzo baja de golpe
+// y el material (que repinta la capa de pelo) deja de ir a tirones.
+try { var r = window.devicePixelRatio || 1; Object.defineProperty(window, 'devicePixelRatio', { get: function () { return Math.min(2, r); } }); } catch (e) {}
+</script>
+<script src="defs.js"></script><script src="bundle.js"></script>
+<script>
+// El puente se define PRIMERO: si el dibujo inicial fallara, la app tiene que poder mandar
+// igualmente el estado despues.
+window.wixisSet = function (shape, material, color, state) {
+  try {
+    return WiXis.show('stage', shape, material, color, state || 'idle') ? 'ok' : 'no';
+  } catch (e) {
+    return 'error';
+  }
+};
+window.wixisEstado = function () { try { return WiXis.state ? WiXis.state('stage') : ''; } catch (e) { return ''; } };
+// Estado inicial: el del ancla si lo hay (por si se recarga), si no el de siempre.
+var ini = (location.hash || '').replace('#', '').split('|');
+var col0 = ini[2] || '#ef4568';
+if (col0.charAt(0) !== '#') col0 = '#' + col0;
+try {
+  window.wixisSet(ini[0] || 'bear', ini[1] || 'fluffy', col0, ini[3] || 'idle');
+} catch (e) {}
+</script></body></html>

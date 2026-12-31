@@ -1,0 +1,141 @@
+WiXis IA 0.0
+============
+
+QUÉ ES
+Dos apps nativas en SwiftUI, en un solo proyecto de Xcode. Nada de web: no hay
+página, no hay navegador dentro, no hay servidor web que abrir. Todo se dibuja
+en la app.
+
+  · WiXis       -> la app del Mac (la importante)
+  · WiXisPhone  -> la app del iPhone, se conecta a tu Mac
+
+Diseño: dirección C, Matriz. Negro puro, nada de color. Los ojos son dos paneles
+de puntos donde solo se encienden los que forman la forma del ojo y el resto
+queda como rejilla apagada. Etiquetas en monoespaciada, entrada en cápsula fina,
+todo geométrico. Los puntos se encienden en ola cuando piensa, la forma del ojo
+cambia de estado a estado (se estrecha, se abre, parpadea) y una franja de luz
+barre la matriz cuando habla.
+
+ABRIR EN EL MAC
+1. Descomprime y abre WiXis.xcodeproj.
+2. Arriba elige el esquema "WiXis" y "My Mac". Play (⌘R).
+3. La firma ya viene con tu Team y automática. No toques Signing.
+
+INSTALAR EN EL IPHONE
+1. Esquema "WiXisPhone" y tu iPhone enchufado.
+2. Play. El iPhone pedirá confiar en el Mac (Ajustes > General > VPN y gestión
+   de dispositivos). Con cuenta gratis dura 7 días.
+3. En el Mac, en Ajustes, activa "Permitir que mi iPhone se conecte" y guarda.
+   Ahí salen el código de 6 cifras y un QR.
+4. En el iPhone: apunta la cámara al QR (abre la app sola), o escribe la
+   dirección y el código a mano. Los dos en la misma wifi.
+
+MATERIALES Y COLORES (como en la web de las caras)
+Cada cara tiene su material: flat, fluffy, glass, pixel, clay, chrome y holo,
+dibujados de verdad en la app (no son etiquetas): el fluffy tiene borde difuso,
+el glass es translúcido con brillo y canto, el pixel lleva rejilla, el clay tiene
+sombra y luz, el chrome es espejo con horizonte y el holo es iridiscente con
+líneas. Y su color: los 11 de la web más el que quieras con el selector.
+Todo se elige en el panel de caras, con un escenario grande que lo enseña en
+quieto, pensando o hablando, y una tira con todas las formas ya con ese material
+y ese color. Y la IA también puede cambiarlo: si le pides "ponte de cristal en
+azul", usa su herramienta y se queda guardado.
+
+AUTOMATIZACIÓN DE VERDAD
+El servidor ahora maneja el Mac: ver la pantalla y leer lo que pone (captura +
+reconocimiento de texto de macOS), mover el ratón, pulsar, botón derecho,
+arrastrar, escribir, pulsar teclas y combinaciones, hacer scroll, listar, mover,
+redimensionar y poner a pantalla completa ventanas, abrir y cerrar apps, leer y
+copiar el portapapeles, volumen, silencio, modo oscuro, batería, disco, wifi,
+Spotify (sin instalar nada, con el reproductor web en Chrome), Música, atajos,
+archivos, documentos y zips. Cuando algo necesita un permiso de macOS, la app lo
+dice y lleva a los ajustes.
+
+PERMISOS DE VERDAD
+El panel de conectores ya no dice "activo" a todo. La app le pregunta al servidor
+y el servidor mira el Mac en ese momento: si la app está instalada, si el comando
+existe, si lo tienes apagado en ajustes. Los estados posibles son activo, apagado,
+no instalado, no disponible y pronto. Los que se pueden encender y apagar (web y
+tu mac) llevan interruptor y se guardan. Si el servidor no contesta, el panel no
+enseña nada y lo dice, para no mentir.
+
+CARAS CON SU PROPIA ANIMACIÓN
+Cada forma de Moodbots se mueve sola: respira, se balancea, parpadea con su
+propio ritmo (cada una con su tiempo, sacado de su nombre), mira a los lados y
+cambia el gesto según lo que esté haciendo: se estrecha al pensar, se ensancha
+cuando se sorprende y se aplasta un poco al hablar. En la rejilla del panel se
+ven todas animadas a la vez, cada una a su aire.
+
+PANELES NUEVOS
+Caras, conectores, ajustes e historial, rediseñados con el mismo idioma que la
+pantalla principal: negro puro, mono espaciada, filas con icono en círculo fino,
+pastillas de estado, tarjetas con borde de un pixel, cabecera con subtítulo,
+botón de cerrar redondo, todo entrando escalonado y con muelle.
+
+BOTONES NUEVOS
+Primario blanco con etiqueta mono y sombra suave, secundario con borde fino,
+cerrar redondo, interruptores pequeños, iconos en círculo que se iluminan al
+pasar por encima. Todos se hunden al pulsarlos.
+
+ANIMACIONES
+- Los ojos: respiran, flotan, miran a los lados a saltos, parpadean (a veces dos
+  veces seguidas), se abren cuando les llega un mensaje, se estremecen si algo
+  falla y bajan la mirada mientras escribes.
+- Pensando: una ola recorre los puntos y el ojo se estrecha. Hablando: una banda
+  de luz cruza la matriz. Escuchando: los ojos laten con la voz.
+- Cada cambio de estado se interpola, nunca salta.
+- Paneles: entran con muelle, el fondo se oscurece y el contenido se aparta.
+- Caras: la rejilla aparece escalonada, cada forma se levanta al pasar por encima
+  y crece al elegirla.
+- Ajustes y conectores: cada bloque entra escalonado; el botón de guardar cambia
+  a "guardado" antes de cerrar.
+- Permiso: la tarjeta entra con muelle, el borde respira y los tres botones
+  entran uno detrás de otro.
+- Onboarding: cada elemento entra escalonado, la barra de pasos se estira, el
+  campo tiembla si la edad no vale y los ojos reaccionan en cada pantalla.
+- Botones: se hunden al pulsarlos y se levantan al pasar el ratón.
+- El brillo del fondo sigue al ratón.
+
+QUÉ HACE
+- Sus ojos lente con 65 estados, boca cuando habla, parpadeo, todo suavizado
+  cuadro a cuadro a 120 en el iPhone.
+- Mientras piensa cambia de forma sola por las de Moodbots y vuelve a sus ojos.
+- Píldora para escribir; en el iPhone también dictado con el marco de voz de
+  Apple. Contesta en voz alta (se apaga en Ajustes).
+- Permisos: No permitir / Permitir una vez / Permitir siempre.
+- Inicio de una cosa por pantalla, animado: "Bienvenido a WiXis" letra a letra,
+  nombre, edad, cuenta de Google (obligatoria), carácter y nombre del asistente.
+- Caras: 116 formas distintas (Moodbots), cada una con su dibujo, para elegir la que quieras.
+- Conectores reales por el Mac: Spotify, Música, Notas, Calendario,
+  Recordatorios, Safari, Atajos, Archivos, Portapapeles, Capturas, Sistema,
+  Pantalla (lee el texto de la pantalla con Vision, solo texto).
+- El servidor (IA, memoria, apps del Mac) va dentro de la app, en server.
+
+AVISO
+Escrito sin un Mac delante: no está compilado. El proyecto pasa una comprobación
+estricta (sin claves duplicadas, todas las referencias resueltas, cada fuente en
+su fase) y he repasado los tipos uno a uno, pero el primer ⌘R puede sacar algún
+error. Mándame el texto y lo arreglo.
+
+Moodbots: Kitze (kitze.io), licencia MIT, Copyright (c) 2026 Dominik Scholz.
+
+NOVEDADES DE ESTA BUILD
+- Las caras son las DE VERDAD: dentro de la app va el motor original de
+  kitze/moodbots (MIT, github.com/kitze/moodbots): 125 formas, 64 estados y
+  expresiones, morphing suave. No son dibujos parecidos: es su motor y sus datos.
+- Los paneles ya no son tarjetas: Caras es un escenario con railes de material y
+  color y una tira con todas las formas; Conectores es una órbita alrededor de la
+  cara; Ajustes es un menú tipográfico grande; Historial es una línea de tiempo.
+- Los botones están en una barra lateral, no abajo.
+- La ventana se puede redimensionar y el diseño se adapta.
+- El servidor lleva versión: si hay uno viejo vivo en el puerto, la app lo mata y
+  arranca el suyo. Ya no se queda con un servidor de una build anterior.
+- Ver la pantalla ahora pide permiso de Grabación de pantalla y te lleva al ajuste
+  exacto; sin permiso lo dice claro en vez de hacer una captura vacía.
+- Buscar apps instaladas mira /Applications, /System/Applications, ~/Applications,
+  el índice de LaunchServices y Spotlight, no solo una carpeta.
+
+REQUISITOS
+macOS 14 o superior (lo pide el motor de las caras) y Xcode 15 o 16.
+La primera vez que use "leer pantalla" o el teclado tarda unos segundos porque
+compila un ayudante en Swift; después va rápido.
